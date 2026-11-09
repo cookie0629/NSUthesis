@@ -1,0 +1,10 @@
+{
+  "created_at": "2026-10-30T10:07:54.000925+00:00",
+  "run_retrieval_sha256": "9da5c281198e67f1fa7c80eb5ceb9ebfd0b859670dd7a4164ea87751caaece64",
+  "independent_evidence_sha256": "3a0e63afdb55de72fd3bb9acea3c51b5121133a75812d745ce13ccfafabd33cb",
+  "pool_sha256": "042734c667cc9b756b2a77ff3e4aae9c0d0b6b7ebc2874099daf2e8f4e2349c2",
+  "seed": 20261203,
+  "pool_items": 548,
+  "independent_evidence_items": 30,
+  "note": "System sources hidden in blinded_pool; no labels inferred from retrieval."
+}

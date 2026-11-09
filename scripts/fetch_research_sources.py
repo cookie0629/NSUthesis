@@ -15,6 +15,20 @@ HEADERS = {
     "occt_geomabs_shape": "src/GeomAbs/GeomAbs_Shape.hxx",
     "occt_brep_tool": "src/BRep/BRep_Tool.hxx",
     "occt_brepcheck_analyzer": "src/BRepCheck/BRepCheck_Analyzer.hxx",
+    "occt_geomapi_points_to_bspline": "src/GeomAPI/GeomAPI_PointsToBSpline.hxx",
+    "occt_geomconvert_approx_surface": "src/GeomConvert/GeomConvert_ApproxSurface.hxx",
+    "occt_shapefix_face": "src/ShapeFix/ShapeFix_Face.hxx",
+    "occt_shapefix_wire": "src/ShapeFix/ShapeFix_Wire.hxx",
+    "occt_shapefix_shape": "src/ShapeFix/ShapeFix_Shape.hxx",
+    "occt_shapeanalysis_surface": "src/ShapeAnalysis/ShapeAnalysis_Surface.hxx",
+    "occt_shapeanalysis_shape": "src/ShapeAnalysis/ShapeAnalysis_Shape.hxx",
+    "occt_brepbuilderapi_makeface": "src/BRepBuilderAPI/BRepBuilderAPI_MakeFace.hxx",
+    "occt_breplib": "src/BRepLib/BRepLib.hxx",
+    "occt_brepadaptor_surface": "src/BRepAdaptor/BRepAdaptor_Surface.hxx",
+    "occt_brepcheck_result": "src/BRepCheck/BRepCheck_Result.hxx",
+    "occt_geomplate_build_plate_surface": "src/GeomPlate/GeomPlate_BuildPlateSurface.hxx",
+    "occt_shapefix_edge": "src/ShapeFix/ShapeFix_Edge.hxx",
+    "occt_breplib_find_surface": "src/BRepLib/BRepLib_FindSurface.hxx",
 }
 
 

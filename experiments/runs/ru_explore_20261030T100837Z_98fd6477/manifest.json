@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-10-30T10:08:37.860736+00:00",
+  "status": "translation_exploration_no_formal_metrics",
+  "method": "H",
+  "pair_count": 10,
+  "modes": [
+    "direct_ru",
+    "translated_en",
+    "paired_original_en"
+  ],
+  "freeze_file": "experiments/protocols/freeze_20261030T100547Z_de7c5f9f/freeze.json",
+  "freeze_sha256": "50cf237847a1b54b113e0a9ceabe0923f7bb22276eabce8eaf4bf65d0d1755b0",
+  "pair_file_sha256": "bf8b6b408914fe19a584c4459c29cc3a36fb77b553c10235eac667b0caaf091f",
+  "translation_model_revision": "fbd6dc73284f95536648512cc21d57f19191961a",
+  "translation_model_manifest_sha256": "b05652054efb018caab3e324ca7b4eccb8015a086e853026f276b8252f0d76e4",
+  "translation_config_sha256": "43dc4b0bdd96a0d9c61e55adc671e3d980e7be289d8849b603446f80b5f1a5a4",
+  "note": "Exploratory language comparison only; excluded from English ontology-gain comparison."
+}

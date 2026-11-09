@@ -1,0 +1,5 @@
+# Local CPU Russian-to-English Marian model (Python 3.13 runtime).
+torch==2.9.1
+transformers==4.57.6
+sentencepiece==0.2.1
+sacremoses==0.1.1

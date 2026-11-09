@@ -1,0 +1,14 @@
+{
+  "recorded_at": "2026-10-30T10:01:31+00:00",
+  "reviewer_identifier": "project_owner_user",
+  "user_reply": "都认可",
+  "scope": "All source, concept, relation, English test question and Russian paired question items in the named review packet; no relevance labels were supplied.",
+  "review_packet_sha256": "d4b394c04dc22d4012d9f3e7eaee0343c7abdae0cdc9fd077d7e68261dce2d0f",
+  "approved_counts": {
+    "data/sources/registry.jsonl": 17,
+    "data/evaluation/test_questions_draft.jsonl": 30,
+    "data/evaluation/ru_en_pairs_draft.jsonl": 10,
+    "concepts": 34,
+    "relations": 22
+  }
+}

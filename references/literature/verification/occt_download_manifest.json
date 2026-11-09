@@ -8,7 +8,7 @@
       "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/Geom/Geom_BSplineSurface.hxx",
       "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
       "product_version": "OCCT 7.9.0 (V7_9_0)",
-      "retrieved_at": "2026-10-22T11:45:51.680891+00:00",
+      "retrieved_at": "2026-10-30T09:15:46.365900+00:00",
       "local_path": "data/raw/occt-7.9.0/Geom_BSplineSurface.hxx",
       "content_sha256": "5ca634705f814bf0f27dc57537a15257119fd2154c7dcd6fa4151e93463a02a4",
       "status": "downloaded"
@@ -19,7 +19,7 @@
       "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/Geom/Geom_Surface.hxx",
       "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
       "product_version": "OCCT 7.9.0 (V7_9_0)",
-      "retrieved_at": "2026-10-22T11:45:52.334118+00:00",
+      "retrieved_at": "2026-10-30T09:15:46.966989+00:00",
       "local_path": "data/raw/occt-7.9.0/Geom_Surface.hxx",
       "content_sha256": "d5c131f15ef3984bdceec8a9d68656918439991e990987f427a7fb786b7e991a",
       "status": "downloaded"
@@ -30,7 +30,7 @@
       "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/GeomAPI/GeomAPI_PointsToBSplineSurface.hxx",
       "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
       "product_version": "OCCT 7.9.0 (V7_9_0)",
-      "retrieved_at": "2026-10-22T11:45:53.125442+00:00",
+      "retrieved_at": "2026-10-30T09:15:47.461845+00:00",
       "local_path": "data/raw/occt-7.9.0/GeomAPI_PointsToBSplineSurface.hxx",
       "content_sha256": "6c1ae8a6d7f2c20ef72af460fd111268cff6b2ead0492768c7cc993e1e45676f",
       "status": "downloaded"
@@ -41,7 +41,7 @@
       "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/GeomAbs/GeomAbs_Shape.hxx",
       "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
       "product_version": "OCCT 7.9.0 (V7_9_0)",
-      "retrieved_at": "2026-10-22T11:45:53.695455+00:00",
+      "retrieved_at": "2026-10-30T09:15:47.972617+00:00",
       "local_path": "data/raw/occt-7.9.0/GeomAbs_Shape.hxx",
       "content_sha256": "f361f8e32d2bde7dc6e060ff7bd276f38a17cf95fd8799f449c5d11ce5cb7660",
       "status": "downloaded"
@@ -52,7 +52,7 @@
       "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/BRep/BRep_Tool.hxx",
       "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
       "product_version": "OCCT 7.9.0 (V7_9_0)",
-      "retrieved_at": "2026-10-22T11:45:54.190775+00:00",
+      "retrieved_at": "2026-10-30T09:15:48.480821+00:00",
       "local_path": "data/raw/occt-7.9.0/BRep_Tool.hxx",
       "content_sha256": "316e69732780f3ff4a0f860fb8fa52ea6bd2ddc139eaa311baca68878b6f062a",
       "status": "downloaded"
@@ -63,9 +63,162 @@
       "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/BRepCheck/BRepCheck_Analyzer.hxx",
       "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
       "product_version": "OCCT 7.9.0 (V7_9_0)",
-      "retrieved_at": "2026-10-22T11:45:54.716902+00:00",
+      "retrieved_at": "2026-10-30T09:15:48.990788+00:00",
       "local_path": "data/raw/occt-7.9.0/BRepCheck_Analyzer.hxx",
       "content_sha256": "e6fd73306676f8df5be8c5070bd25bc55517af6d5f887dc9ee4597334002ff31",
+      "status": "downloaded"
+    },
+    {
+      "source_id": "occt_geomapi_points_to_bspline",
+      "upstream_path": "src/GeomAPI/GeomAPI_PointsToBSpline.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/GeomAPI/GeomAPI_PointsToBSpline.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:49.464831+00:00",
+      "local_path": "data/raw/occt-7.9.0/GeomAPI_PointsToBSpline.hxx",
+      "content_sha256": "bedf9aa29c7537b6a2100817198e70c3efd31e0fca7f30082d6ca12ab64b7372",
+      "status": "downloaded"
+    },
+    {
+      "source_id": "occt_geomconvert_approx_surface",
+      "upstream_path": "src/GeomConvert/GeomConvert_ApproxSurface.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/GeomConvert/GeomConvert_ApproxSurface.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:50.046073+00:00",
+      "local_path": "data/raw/occt-7.9.0/GeomConvert_ApproxSurface.hxx",
+      "content_sha256": "0b053ade90684fe89ca897e61223e8b8aae0a6c5ed52f750b7e9c73ea12778b7",
+      "status": "downloaded"
+    },
+    {
+      "source_id": "occt_shapefix_face",
+      "upstream_path": "src/ShapeFix/ShapeFix_Face.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/ShapeFix/ShapeFix_Face.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:50.565164+00:00",
+      "local_path": "data/raw/occt-7.9.0/ShapeFix_Face.hxx",
+      "content_sha256": "0e53b80c340627b1c7d19a9c5f7b7715016cad30f29cdfd6fb379f5fad542672",
+      "status": "downloaded"
+    },
+    {
+      "source_id": "occt_shapefix_wire",
+      "upstream_path": "src/ShapeFix/ShapeFix_Wire.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/ShapeFix/ShapeFix_Wire.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:51.059193+00:00",
+      "local_path": "data/raw/occt-7.9.0/ShapeFix_Wire.hxx",
+      "content_sha256": "134443fe6f69560980de6b3b003dee2d00c77276a102161424ce0558f1d6b206",
+      "status": "downloaded"
+    },
+    {
+      "source_id": "occt_shapefix_shape",
+      "upstream_path": "src/ShapeFix/ShapeFix_Shape.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/ShapeFix/ShapeFix_Shape.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:51.560653+00:00",
+      "local_path": "data/raw/occt-7.9.0/ShapeFix_Shape.hxx",
+      "content_sha256": "3cc09769dc3f31bd26e13bd7548c0dc6b5857f5d2259a0387fdb145e0e56bb32",
+      "status": "downloaded"
+    },
+    {
+      "source_id": "occt_shapeanalysis_surface",
+      "upstream_path": "src/ShapeAnalysis/ShapeAnalysis_Surface.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/ShapeAnalysis/ShapeAnalysis_Surface.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:52.069172+00:00",
+      "local_path": "data/raw/occt-7.9.0/ShapeAnalysis_Surface.hxx",
+      "content_sha256": "1d74732734117402c463ef6b0ff00c954c609115aebc23b6a082b2d65bb6ed33",
+      "status": "downloaded"
+    },
+    {
+      "source_id": "occt_shapeanalysis_shape",
+      "upstream_path": "src/ShapeAnalysis/ShapeAnalysis_Shape.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/ShapeAnalysis/ShapeAnalysis_Shape.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:52.576538+00:00",
+      "status": "failed",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source_id": "occt_brepbuilderapi_makeface",
+      "upstream_path": "src/BRepBuilderAPI/BRepBuilderAPI_MakeFace.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/BRepBuilderAPI/BRepBuilderAPI_MakeFace.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:53.037698+00:00",
+      "local_path": "data/raw/occt-7.9.0/BRepBuilderAPI_MakeFace.hxx",
+      "content_sha256": "1b6ff9d4b16df8b81442842c654992bfff3eb51e5bc9b8427d2289c0babb89ea",
+      "status": "downloaded"
+    },
+    {
+      "source_id": "occt_breplib",
+      "upstream_path": "src/BRepLib/BRepLib.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/BRepLib/BRepLib.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:53.540517+00:00",
+      "local_path": "data/raw/occt-7.9.0/BRepLib.hxx",
+      "content_sha256": "91bba334fb5c1356b91c42fb8e707ee6b39c287e086bcf5e6355a794ddcf7879",
+      "status": "downloaded"
+    },
+    {
+      "source_id": "occt_brepadaptor_surface",
+      "upstream_path": "src/BRepAdaptor/BRepAdaptor_Surface.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/BRepAdaptor/BRepAdaptor_Surface.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:54.057972+00:00",
+      "local_path": "data/raw/occt-7.9.0/BRepAdaptor_Surface.hxx",
+      "content_sha256": "9c0ec62550710d85cdf8a3960eb825c50f2e5788a86934fc935a41ee72d1ddb2",
+      "status": "downloaded"
+    },
+    {
+      "source_id": "occt_brepcheck_result",
+      "upstream_path": "src/BRepCheck/BRepCheck_Result.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/BRepCheck/BRepCheck_Result.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:54.534887+00:00",
+      "local_path": "data/raw/occt-7.9.0/BRepCheck_Result.hxx",
+      "content_sha256": "8845758074e3876095c805a30f723f9c3065b5b4da19b164ec23c2bc6685ff74",
+      "status": "downloaded"
+    },
+    {
+      "source_id": "occt_geomplate_build_plate_surface",
+      "upstream_path": "src/GeomPlate/GeomPlate_BuildPlateSurface.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/GeomPlate/GeomPlate_BuildPlateSurface.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:55.036406+00:00",
+      "local_path": "data/raw/occt-7.9.0/GeomPlate_BuildPlateSurface.hxx",
+      "content_sha256": "7b8626b0f905af488dcb2ebc804d9b357a4f56341217fd073cfdd02d05365bbf",
+      "status": "downloaded"
+    },
+    {
+      "source_id": "occt_shapefix_edge",
+      "upstream_path": "src/ShapeFix/ShapeFix_Edge.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/ShapeFix/ShapeFix_Edge.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:55.516531+00:00",
+      "local_path": "data/raw/occt-7.9.0/ShapeFix_Edge.hxx",
+      "content_sha256": "d2aa0849c71e4c6354102f96304831bf87c4770f83bf92143f2be81553c8db20",
+      "status": "downloaded"
+    },
+    {
+      "source_id": "occt_breplib_find_surface",
+      "upstream_path": "src/BRepLib/BRepLib_FindSurface.hxx",
+      "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/src/BRepLib/BRepLib_FindSurface.hxx",
+      "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
+      "product_version": "OCCT 7.9.0 (V7_9_0)",
+      "retrieved_at": "2026-10-30T09:15:56.040398+00:00",
+      "local_path": "data/raw/occt-7.9.0/BRepLib_FindSurface.hxx",
+      "content_sha256": "4d74888f453287da53f6c2dec708eef878ba141c23b8c04b83a25fe1d46177f3",
       "status": "downloaded"
     },
     {
@@ -74,7 +227,7 @@
       "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/LICENSE_LGPL_21.txt",
       "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
       "product_version": "OCCT 7.9.0 (V7_9_0)",
-      "retrieved_at": "2026-10-22T11:45:55.298199+00:00",
+      "retrieved_at": "2026-10-30T09:15:56.635820+00:00",
       "local_path": "data/raw/occt-7.9.0/LICENSE_LGPL_21.txt",
       "content_sha256": "e237fa56668030e928551ddd60f05df5fe957f75eab874bbd017e085ed722e7c",
       "status": "downloaded"
@@ -85,7 +238,7 @@
       "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/858dd02fed80c8ca68cf1d70a6e03ecf97f849ca/OCCT_LGPL_EXCEPTION.txt",
       "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
       "product_version": "OCCT 7.9.0 (V7_9_0)",
-      "retrieved_at": "2026-10-22T11:45:55.933059+00:00",
+      "retrieved_at": "2026-10-30T09:15:57.128181+00:00",
       "local_path": "data/raw/occt-7.9.0/OCCT_LGPL_EXCEPTION.txt",
       "content_sha256": "04580a884ea6cea294402649ff7b5cbb167d47462d1340a4ed33e550db10a81b",
       "status": "downloaded"

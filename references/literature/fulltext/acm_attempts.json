@@ -1,0 +1,26 @@
+[
+  {
+    "id": "rrf_2009",
+    "status": "pending",
+    "url": "https://dl.acm.org/doi/pdf/10.1145/1571941.1572114",
+    "reason": "HTTP 403, content-type text/html; charset=UTF-8, bytes 5525"
+  },
+  {
+    "id": "ndcg_2002",
+    "status": "pending",
+    "url": "https://dl.acm.org/doi/pdf/10.1145/582415.582418",
+    "reason": "HTTP 403, content-type text/html; charset=UTF-8, bytes 5519"
+  },
+  {
+    "id": "query_expansion_2012",
+    "status": "pending",
+    "url": "https://dl.acm.org/doi/pdf/10.1145/2071389.2071390",
+    "reason": "HTTP 403, content-type text/html; charset=UTF-8, bytes 5525"
+  },
+  {
+    "id": "colbert_2020",
+    "status": "pending",
+    "url": "https://dl.acm.org/doi/pdf/10.1145/3397271.3401075",
+    "reason": "HTTP 403, content-type text/html; charset=UTF-8, bytes 5525"
+  }
+]

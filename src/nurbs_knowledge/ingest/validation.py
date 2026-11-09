@@ -6,7 +6,7 @@ from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlparse
 
-from src.nurbs_knowledge.common import comment_text, local_path, read_jsonl, sha256_file, text_hash
+from nurbs_knowledge.common import comment_text, local_path, read_jsonl, sha256_file, text_hash
 
 SOURCE_FIELDS = (
     "source_id", "title", "publisher", "canonical_url", "retrieved_at", "language",
@@ -53,6 +53,8 @@ def validate_corpus(root: Path) -> tuple[dict[str, dict], list[dict], list[str]]
         sources[source_id] = row
         if row["permission_status"] not in {"pending", "approved", "excluded"}:
             errors.append(f"{prefix}: invalid permission_status")
+        if "human_review_status" in row and row["human_review_status"] not in {"pending_human_review", "human_approved", "human_rejected"}:
+            errors.append(f"{prefix}: invalid human_review_status")
         missing = [field for field in SOURCE_FIELDS if field not in row]
         if missing:
             errors.append(f"{prefix}: missing fields: {', '.join(missing)}")

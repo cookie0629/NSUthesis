@@ -1,6 +1,916 @@
 {
-  "schema_version": "0.1",
-  "status": "empty_scaffold",
-  "concepts": [],
-  "relations": []
+  "schema_version": "1.0",
+  "status": "assistant_evidence_checked_pending_human_review",
+  "concepts": [
+    {
+      "concept_id": "bspline_surface",
+      "label": "B-spline surface",
+      "aliases": [
+        "BSpline surface",
+        "Geom_BSplineSurface"
+      ],
+      "evidence": {
+        "chunk_id": "occt_geom_bspline_surface_L0046_L0059",
+        "quote": "A BSpline surface is defined by:"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "surface_degree",
+      "label": "surface degree",
+      "aliases": [
+        "degree",
+        "degrees"
+      ],
+      "evidence": {
+        "chunk_id": "occt_geom_bspline_surface_L0046_L0059",
+        "quote": "its degrees, in the u and v parametric directions"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "control_pole",
+      "label": "control pole",
+      "aliases": [
+        "pole",
+        "control point"
+      ],
+      "evidence": {
+        "chunk_id": "occt_geom_bspline_surface_L0060_L0095",
+        "quote": "the poles table, which is a double array of gp_Pnt points"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "surface_weight",
+      "label": "surface weight",
+      "aliases": [
+        "weight",
+        "weights"
+      ],
+      "evidence": {
+        "chunk_id": "occt_geom_bspline_surface_L0060_L0095",
+        "quote": "the weights table, which is a double array of reals"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "knot",
+      "label": "knot",
+      "aliases": [
+        "knots"
+      ],
+      "evidence": {
+        "chunk_id": "occt_geom_bspline_surface_L0101_L0142",
+        "quote": "The knots are the parameters of the"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "knot_multiplicity",
+      "label": "knot multiplicity",
+      "aliases": [
+        "multiplicity",
+        "multiplicities"
+      ],
+      "evidence": {
+        "chunk_id": "occt_geom_bspline_surface_L0101_L0142",
+        "quote": "multiplicities define the repetition of the knots."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "surface_continuity",
+      "label": "surface continuity",
+      "aliases": [
+        "continuity",
+        "GeomAbs_Shape"
+      ],
+      "evidence": {
+        "chunk_id": "occt_geom_bspline_surface_L0101_L0142",
+        "quote": "degree of continuity of the surface at that knot"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "periodic_surface",
+      "label": "periodic surface",
+      "aliases": [
+        "periodicity",
+        "IsUPeriodic"
+      ],
+      "evidence": {
+        "chunk_id": "occt_geom_surface_L0160_L0167",
+        "quote": "Checks if this surface is periodic in the u parametric direction."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "closed_surface",
+      "label": "closed surface",
+      "aliases": [
+        "closure",
+        "IsUClosed"
+      ],
+      "evidence": {
+        "chunk_id": "occt_geom_surface_L0145_L0150",
+        "quote": "Checks whether this surface is closed in the u parametric direction."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "surface_derivative",
+      "label": "surface derivative",
+      "aliases": [
+        "first derivative",
+        "second derivative",
+        "D1",
+        "D2"
+      ],
+      "evidence": {
+        "chunk_id": "occt_geom_surface_L0224_L0227",
+        "quote": "Computes the point P and the first derivatives"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "point_approximation",
+      "label": "point approximation",
+      "aliases": [
+        "GeomAPI_PointsToBSplineSurface",
+        "approximation"
+      ],
+      "evidence": {
+        "chunk_id": "occt_points_to_bspline_surface_L0084_L0090",
+        "quote": "array of  Points.  The resulting BSpline"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "point_interpolation",
+      "label": "point interpolation",
+      "aliases": [
+        "Interpolate",
+        "interpolation"
+      ],
+      "evidence": {
+        "chunk_id": "occt_points_to_bspline_surface_L0167_L0171",
+        "quote": "Interpolates  a BSpline Surface passing  through  an"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "fit_tolerance",
+      "label": "fitting tolerance",
+      "aliases": [
+        "Tol3D",
+        "distance tolerance"
+      ],
+      "evidence": {
+        "chunk_id": "occt_points_to_bspline_surface_L0084_L0090",
+        "quote": "BSpline will be lower to Tol3D."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "face",
+      "label": "B-Rep face",
+      "aliases": [
+        "TopoDS_Face",
+        "face"
+      ],
+      "evidence": {
+        "chunk_id": "occt_brep_tool_L0056_L0057",
+        "quote": "Returns the geometric surface of the face."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "edge",
+      "label": "B-Rep edge",
+      "aliases": [
+        "TopoDS_Edge",
+        "edge"
+      ],
+      "evidence": {
+        "chunk_id": "occt_brep_tool_L0099_L0101",
+        "quote": "Returns the 3D curve  of the edge."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "pcurve",
+      "label": "edge pcurve",
+      "aliases": [
+        "PCurve",
+        "curve on surface",
+        "CurveOnSurface"
+      ],
+      "evidence": {
+        "chunk_id": "occt_brep_tool_L0119_L0125",
+        "quote": "parametric  space of  the"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "edge_tolerance",
+      "label": "edge tolerance",
+      "aliases": [
+        "tolerance",
+        "edge tolerance"
+      ],
+      "evidence": {
+        "chunk_id": "occt_brepcheck_analyzer_L0138_L0146",
+        "quote": "tolerance value coded on the edge."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "same_parameter",
+      "label": "SameParameter flag",
+      "aliases": [
+        "SameParameter"
+      ],
+      "evidence": {
+        "chunk_id": "occt_brepcheck_analyzer_L0138_L0146",
+        "quote": "If the edge is contained by a face, and it has SameParameter and"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "same_range",
+      "label": "SameRange flag",
+      "aliases": [
+        "SameRange"
+      ],
+      "evidence": {
+        "chunk_id": "occt_brepcheck_analyzer_L0138_L0146",
+        "quote": "SameRange flags set to Standard_True, IsValid checks"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "shape_validity",
+      "label": "shape validity",
+      "aliases": [
+        "validity",
+        "BRepCheck_Analyzer",
+        "IsValid"
+      ],
+      "evidence": {
+        "chunk_id": "occt_brepcheck_analyzer_L0029_L0035",
+        "quote": "A framework to check the overall"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "shape_analysis",
+      "label": "shape analysis",
+      "aliases": [
+        "ShapeAnalysis",
+        "diagnosis"
+      ],
+      "evidence": {
+        "chunk_id": "occt_brepcheck_analyzer_L0029_L0035",
+        "quote": "ShapeAnalysis, ShapeUpgrade, and ShapeFix packages."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "shape_fix",
+      "label": "shape repair",
+      "aliases": [
+        "ShapeFix",
+        "repair"
+      ],
+      "evidence": {
+        "chunk_id": "occt_brepcheck_analyzer_L0029_L0035",
+        "quote": "ShapeAnalysis, ShapeUpgrade, and ShapeFix packages."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "missing_pcurve",
+      "label": "missing pcurve",
+      "aliases": [
+        "no pcurve",
+        "missing pcurve"
+      ],
+      "evidence": {
+        "chunk_id": "occt_shapefix_edge_L0042_L0048",
+        "quote": "- no 3d curve or pcurve,"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "missing_curve3d",
+      "label": "missing 3D curve",
+      "aliases": [
+        "no 3d curve",
+        "missing 3d curve"
+      ],
+      "evidence": {
+        "chunk_id": "occt_shapefix_edge_L0042_L0048",
+        "quote": "- no 3d curve or pcurve,"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "edge_repair",
+      "label": "edge repair",
+      "aliases": [
+        "ShapeFix_Edge",
+        "FixAddPCurve",
+        "FixAddCurve3d"
+      ],
+      "evidence": {
+        "chunk_id": "occt_shapefix_edge_L0042_L0048",
+        "quote": "Fixing invalid edge."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "face_repair",
+      "label": "face repair",
+      "aliases": [
+        "ShapeFix_Face"
+      ],
+      "evidence": {
+        "chunk_id": "occt_shapefix_face_L0047_L0051",
+        "quote": "various fixes on face"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "wire_repair",
+      "label": "wire repair",
+      "aliases": [
+        "ShapeFix_Wire"
+      ],
+      "evidence": {
+        "chunk_id": "occt_shapefix_wire_L0039_L0078",
+        "quote": "tools for repairing a wire."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "wire_gap",
+      "label": "wire gap",
+      "aliases": [
+        "gap between edges",
+        "disconnected edges"
+      ],
+      "evidence": {
+        "chunk_id": "occt_shapefix_wire_L0392_L0397",
+        "quote": "Test if two adjucent edges are disconnected in 2d"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "self_intersection",
+      "label": "self intersection",
+      "aliases": [
+        "self-intersecting pcurve",
+        "self intersection"
+      ],
+      "evidence": {
+        "chunk_id": "occt_shapefix_wire_L0517_L0526",
+        "quote": "Detect and fix self-intersecting pcurve"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "surface_singularity",
+      "label": "surface singularity",
+      "aliases": [
+        "singularity",
+        "singularities"
+      ],
+      "evidence": {
+        "chunk_id": "occt_shapeanalysis_surface_L0033_L0057",
+        "quote": "detection surface singularities"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "missing_natural_boundary",
+      "label": "missing natural boundary",
+      "aliases": [
+        "missing natural boundary",
+        "no natural boundary"
+      ],
+      "evidence": {
+        "chunk_id": "occt_shapefix_face_L0188_L0193",
+        "quote": "Adds natural boundary on face if it is missing."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "reversed_pcurve",
+      "label": "reversed pcurve",
+      "aliases": [
+        "opposite pcurve",
+        "reversed pcurve"
+      ],
+      "evidence": {
+        "chunk_id": "occt_shapefix_edge_L0150_L0160",
+        "quote": "Fixes edge if pcurve is directed opposite to 3d curve"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "degenerated_edge",
+      "label": "degenerated edge",
+      "aliases": [
+        "degenerate edge",
+        "degenerated edge"
+      ],
+      "evidence": {
+        "chunk_id": "occt_shapefix_wire_L0385_L0389",
+        "quote": "Fixes Degenerated Edge"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "concept_id": "null_length_edge",
+      "label": "null length edge",
+      "aliases": [
+        "zero length edge",
+        "null length edge"
+      ],
+      "evidence": {
+        "chunk_id": "occt_shapefix_wire_L0336_L0342",
+        "quote": "Fixes Null Length Edge"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "rel_001",
+      "source_concept_id": "shape_validity",
+      "target_concept_id": "shape_analysis",
+      "type": "diagnosed_with",
+      "evidence": {
+        "chunk_id": "occt_brepcheck_analyzer_L0029_L0035",
+        "quote": "diagnose its specific anomalies and correct them using the services of"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_002",
+      "source_concept_id": "shape_validity",
+      "target_concept_id": "shape_fix",
+      "type": "corrected_with",
+      "evidence": {
+        "chunk_id": "occt_brepcheck_analyzer_L0029_L0035",
+        "quote": "ShapeAnalysis, ShapeUpgrade, and ShapeFix packages."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_003",
+      "source_concept_id": "same_parameter",
+      "target_concept_id": "shape_validity",
+      "type": "checked_by",
+      "evidence": {
+        "chunk_id": "occt_brepcheck_analyzer_L0138_L0146",
+        "quote": "SameParameter and\nSameRange flags set to Standard_True"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_004",
+      "source_concept_id": "same_range",
+      "target_concept_id": "shape_validity",
+      "type": "checked_by",
+      "evidence": {
+        "chunk_id": "occt_brepcheck_analyzer_L0138_L0146",
+        "quote": "SameRange flags set to Standard_True, IsValid checks"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_005",
+      "source_concept_id": "edge_tolerance",
+      "target_concept_id": "shape_validity",
+      "type": "checked_by",
+      "evidence": {
+        "chunk_id": "occt_brepcheck_analyzer_L0138_L0146",
+        "quote": "is less than or equal to tolerance"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_006",
+      "source_concept_id": "missing_pcurve",
+      "target_concept_id": "edge_repair",
+      "type": "remedied_by",
+      "evidence": {
+        "chunk_id": "occt_shapefix_edge_L0101_L0117",
+        "quote": "Adds pcurve(s) of the edge if missing"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_007",
+      "source_concept_id": "missing_curve3d",
+      "target_concept_id": "edge_repair",
+      "type": "remedied_by",
+      "evidence": {
+        "chunk_id": "occt_shapefix_edge_L0125_L0132",
+        "quote": "Tries to build 3d curve of the edge if missing"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_008",
+      "source_concept_id": "same_parameter",
+      "target_concept_id": "edge_repair",
+      "type": "remedied_by",
+      "evidence": {
+        "chunk_id": "occt_shapefix_edge_L0165_L0197",
+        "quote": "Tries to make edge SameParameter"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_009",
+      "source_concept_id": "same_range",
+      "target_concept_id": "edge_repair",
+      "type": "remedied_by",
+      "evidence": {
+        "chunk_id": "occt_shapefix_edge_L0165_L0197",
+        "quote": "First, it makes edge same range if SameRange flag is not set."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_010",
+      "source_concept_id": "wire_gap",
+      "target_concept_id": "wire_repair",
+      "type": "remedied_by",
+      "evidence": {
+        "chunk_id": "occt_shapefix_wire_L0403_L0405",
+        "quote": "Fixes gap between ends of 3d curves"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_011",
+      "source_concept_id": "self_intersection",
+      "target_concept_id": "wire_repair",
+      "type": "remedied_by",
+      "evidence": {
+        "chunk_id": "occt_shapefix_wire_L0517_L0526",
+        "quote": "Detect and fix self-intersecting pcurve"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_012",
+      "source_concept_id": "surface_singularity",
+      "target_concept_id": "shape_analysis",
+      "type": "diagnosed_with",
+      "evidence": {
+        "chunk_id": "occt_shapeanalysis_surface_L0033_L0057",
+        "quote": "detection surface singularities"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_013",
+      "source_concept_id": "face",
+      "target_concept_id": "face_repair",
+      "type": "repaired_with",
+      "evidence": {
+        "chunk_id": "occt_shapefix_face_L0047_L0051",
+        "quote": "various fixes on face"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_014",
+      "source_concept_id": "missing_natural_boundary",
+      "target_concept_id": "face_repair",
+      "type": "remedied_by",
+      "evidence": {
+        "chunk_id": "occt_shapefix_face_L0188_L0193",
+        "quote": "Adds natural boundary on face if it is missing."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_015",
+      "source_concept_id": "reversed_pcurve",
+      "target_concept_id": "edge_repair",
+      "type": "remedied_by",
+      "evidence": {
+        "chunk_id": "occt_shapefix_edge_L0150_L0160",
+        "quote": "Fixes edge if pcurve is directed opposite to 3d curve"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_016",
+      "source_concept_id": "degenerated_edge",
+      "target_concept_id": "wire_repair",
+      "type": "remedied_by",
+      "evidence": {
+        "chunk_id": "occt_shapefix_wire_L0385_L0389",
+        "quote": "Fixes Degenerated Edge"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_017",
+      "source_concept_id": "null_length_edge",
+      "target_concept_id": "wire_repair",
+      "type": "remedied_by",
+      "evidence": {
+        "chunk_id": "occt_shapefix_wire_L0336_L0342",
+        "quote": "Fixes Null Length Edge"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_018",
+      "source_concept_id": "pcurve",
+      "target_concept_id": "edge",
+      "type": "representation_of",
+      "evidence": {
+        "chunk_id": "occt_brep_tool_L0119_L0125",
+        "quote": "curve  associated to the  edge"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_019",
+      "source_concept_id": "knot_multiplicity",
+      "target_concept_id": "surface_continuity",
+      "type": "determines",
+      "evidence": {
+        "chunk_id": "occt_geom_bspline_surface_L0101_L0142",
+        "quote": "Degree of continuity at knot(i) = Degree - Multi(i)"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_020",
+      "source_concept_id": "closed_surface",
+      "target_concept_id": "periodic_surface",
+      "type": "required_for",
+      "evidence": {
+        "chunk_id": "occt_geom_surface_L0160_L0167",
+        "quote": "this surface is closed in the u parametric direction, and"
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_021",
+      "source_concept_id": "surface_continuity",
+      "target_concept_id": "surface_derivative",
+      "type": "required_for",
+      "evidence": {
+        "chunk_id": "occt_geom_surface_L0224_L0227",
+        "quote": "Raised if the continuity of the surface is not C1."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    },
+    {
+      "relation_id": "rel_022",
+      "source_concept_id": "fit_tolerance",
+      "target_concept_id": "point_approximation",
+      "type": "constrains",
+      "evidence": {
+        "chunk_id": "occt_points_to_bspline_surface_L0084_L0090",
+        "quote": "BSpline will be lower to Tol3D."
+      },
+      "evidence_status": "evidence_verified",
+      "review_status": "human_approved",
+      "human_reviewer": "project_owner_user",
+      "human_reviewed_at": "2026-10-30T10:01:31+00:00",
+      "human_review_basis": "User replied 都认可 to the review-packet request in this chat; approval recorded at the timestamp shown."
+    }
+  ]
 }

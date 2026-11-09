@@ -1,0 +1,4 @@
+# Local CPU vector inference, verified on Python 3.13 before freezing.
+onnxruntime==1.23.2
+tokenizers==0.22.1
+huggingface_hub==0.35.3

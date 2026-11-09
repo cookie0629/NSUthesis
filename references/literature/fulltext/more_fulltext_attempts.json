@@ -1,0 +1,27 @@
+[
+  {
+    "id": "bm25_author",
+    "url": "https://www.staff.city.ac.uk/~sbrp622/papers/Foundations_BM25_review.pdf",
+    "status": "pending",
+    "http_status": 404,
+    "bytes": 196,
+    "kind": "other"
+  },
+  {
+    "id": "query_expansion_arxiv",
+    "url": "https://arxiv.org/pdf/1205.2427",
+    "status": "rejected_wrong_paper",
+    "http_status": 200,
+    "bytes": 209271,
+    "kind": "pdf",
+    "reason": "PDF arXiv:1205.2427 is an unrelated physics paper; not included in reading or bibliography."
+  },
+  {
+    "id": "ndcg_citeseer",
+    "url": "https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=10.1.1.20.3161",
+    "status": "pending",
+    "http_status": 429,
+    "bytes": 620,
+    "kind": "other"
+  }
+]

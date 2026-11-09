@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sbert_2019",
+    "url": "https://aclanthology.org/D19-1410.pdf",
+    "status": "downloaded",
+    "local_path": "references/literature/fulltext/sbert_2019.pdf",
+    "bytes": 570263,
+    "sha256": "e2703128039850ba7e098bfc6c7d9f3f3e75e6318815c5dd90af71085b1d384e",
+    "retrieved_at": "2026-10-30T10:02:36.681524+00:00"
+  },
+  {
+    "id": "dpr_2020",
+    "url": "https://aclanthology.org/2020.emnlp-main.550.pdf",
+    "status": "downloaded",
+    "local_path": "references/literature/fulltext/dpr_2020.pdf",
+    "bytes": 403775,
+    "sha256": "2abfc7991519be2b8ce30215905516fdb593218b7bf59e50ece0d8a088a7c4d5",
+    "retrieved_at": "2026-10-30T10:02:38.425107+00:00"
+  },
+  {
+    "id": "rag_2020",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf",
+    "status": "downloaded",
+    "local_path": "references/literature/fulltext/rag_2020.pdf",
+    "bytes": 946122,
+    "sha256": "720f67eb41aa49995d5fcf3d24ac7efe431fbe08ce109b14b5a9fa4d4ebe2f8b",
+    "retrieved_at": "2026-10-30T10:03:00.781639+00:00"
+  }
+]

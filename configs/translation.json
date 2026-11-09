@@ -1,0 +1,9 @@
+{
+  "model_id": "Helsinki-NLP/opus-mt-ru-en",
+  "revision": "fbd6dc73284f95536648512cc21d57f19191961a",
+  "license": "cc-by-4.0",
+  "device": "cpu",
+  "num_beams": 4,
+  "max_input_tokens": 512,
+  "max_new_tokens": 128
+}

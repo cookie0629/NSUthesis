@@ -2,11 +2,807 @@
   "commit": "858dd02fed80c8ca68cf1d70a6e03ecf97f849ca",
   "method": "assistant-curated complete paragraphs or API comment blocks; strip //! only; no model tokenizer",
   "selections": {
-    "occt_geom_bspline_surface": [[46,59,"Geom_BSplineSurface: definition"],[60,100,"Geom_BSplineSurface: poles and weights"],[101,146,"Geom_BSplineSurface: knots, multiplicities and periodicity"]],
-    "occt_geom_surface": [[30,51,"Geom_Surface: parameterized surface"],[137,139,"Geom_Surface::Bounds"],[145,150,"Geom_Surface::IsUClosed"],[160,167,"Geom_Surface::IsUPeriodic"],[194,205,"Geom_Surface::Continuity"],[224,227,"Geom_Surface::D1"],[234,236,"Geom_Surface::D2"]],
-    "occt_points_to_bspline_surface": [[31,68,"GeomAPI_PointsToBSplineSurface: approximation and interpolation"],[84,90,"GeomAPI_PointsToBSplineSurface: approximation constraints"],[113,116,"GeomAPI_PointsToBSplineSurface: variational smoothing"],[167,171,"GeomAPI_PointsToBSplineSurface::Interpolate"]],
-    "occt_geomabs_shape": [[20,46,"GeomAbs_Shape: continuity categories"]],
-    "occt_brep_tool": [[42,43,"BRep_Tool: purpose"],[56,57,"BRep_Tool::Surface"],[86,86,"BRep_Tool::Tolerance (face)"],[99,101,"BRep_Tool::Curve"],[119,125,"BRep_Tool::CurveOnSurface"],[236,238,"BRep_Tool::IsClosed (edge on face)"]],
-    "occt_brepcheck_analyzer": [[29,35,"BRepCheck_Analyzer: purpose"],[41,57,"BRepCheck_Analyzer: GeomControls"],[87,91,"BRepCheck_Analyzer::SetExactMethod"],[108,146,"BRepCheck_Analyzer::IsValid"]]
-  }
+    "occt_geom_bspline_surface": [
+      [
+        46,
+        59,
+        "Geom_BSplineSurface: definition"
+      ],
+      [
+        60,
+        100,
+        "Geom_BSplineSurface: poles and weights"
+      ],
+      [
+        101,
+        146,
+        "Geom_BSplineSurface: knots, multiplicities and periodicity"
+      ]
+    ],
+    "occt_geom_surface": [
+      [
+        30,
+        51,
+        "Geom_Surface: parameterized surface"
+      ],
+      [
+        137,
+        139,
+        "Geom_Surface::Bounds"
+      ],
+      [
+        145,
+        150,
+        "Geom_Surface::IsUClosed"
+      ],
+      [
+        160,
+        167,
+        "Geom_Surface::IsUPeriodic"
+      ],
+      [
+        194,
+        205,
+        "Geom_Surface::Continuity"
+      ],
+      [
+        224,
+        227,
+        "Geom_Surface::D1"
+      ],
+      [
+        234,
+        236,
+        "Geom_Surface::D2"
+      ]
+    ],
+    "occt_points_to_bspline_surface": [
+      [
+        31,
+        68,
+        "GeomAPI_PointsToBSplineSurface: approximation and interpolation"
+      ],
+      [
+        84,
+        90,
+        "GeomAPI_PointsToBSplineSurface: approximation constraints"
+      ],
+      [
+        113,
+        116,
+        "GeomAPI_PointsToBSplineSurface: variational smoothing"
+      ],
+      [
+        167,
+        171,
+        "GeomAPI_PointsToBSplineSurface::Interpolate"
+      ]
+    ],
+    "occt_geomabs_shape": [
+      [
+        20,
+        46,
+        "GeomAbs_Shape: continuity categories"
+      ]
+    ],
+    "occt_brep_tool": [
+      [
+        42,
+        43,
+        "BRep_Tool: purpose"
+      ],
+      [
+        56,
+        57,
+        "BRep_Tool::Surface"
+      ],
+      [
+        86,
+        86,
+        "BRep_Tool::Tolerance (face)"
+      ],
+      [
+        99,
+        101,
+        "BRep_Tool::Curve"
+      ],
+      [
+        119,
+        125,
+        "BRep_Tool::CurveOnSurface"
+      ],
+      [
+        236,
+        238,
+        "BRep_Tool::IsClosed (edge on face)"
+      ]
+    ],
+    "occt_brepcheck_analyzer": [
+      [
+        29,
+        35,
+        "BRepCheck_Analyzer: purpose"
+      ],
+      [
+        41,
+        57,
+        "BRepCheck_Analyzer: GeomControls"
+      ],
+      [
+        87,
+        91,
+        "BRepCheck_Analyzer::SetExactMethod"
+      ],
+      [
+        108,
+        146,
+        "BRepCheck_Analyzer::IsValid"
+      ]
+    ],
+    "occt_brepadaptor_surface": [
+      [
+        41,
+        52,
+        "BRepAdaptor_Surface: The Surface from BRepAdaptor allows to  use a Face"
+      ],
+      [
+        60,
+        63,
+        "BRepAdaptor_Surface: Creates a surface to  access the geometry  of <F>."
+      ],
+      [
+        107,
+        109,
+        "BRepAdaptor_Surface: If necessary, breaks the surface in U intervals of"
+      ],
+      [
+        115,
+        117,
+        "BRepAdaptor_Surface: If necessary, breaks the surface in V intervals of"
+      ],
+      [
+        133,
+        137,
+        "BRepAdaptor_Surface: Returns    a  surface trimmed in the U direction"
+      ],
+      [
+        142,
+        145,
+        "BRepAdaptor_Surface: Returns    a  surface trimmed in the V direction  between"
+      ],
+      [
+        162,
+        163,
+        "BRepAdaptor_Surface: Computes the point of parameters U,V on the surface."
+      ],
+      [
+        172,
+        175,
+        "BRepAdaptor_Surface: Computes the point  and the first derivatives on the surface."
+      ],
+      [
+        182,
+        185,
+        "BRepAdaptor_Surface: Computes   the point,  the  first  and  second"
+      ],
+      [
+        195,
+        198,
+        "BRepAdaptor_Surface: Computes the point,  the first, second and third"
+      ],
+      [
+        212,
+        216,
+        "BRepAdaptor_Surface: Computes the derivative of order Nu in the direction"
+      ],
+      [
+        236,
+        239,
+        "BRepAdaptor_Surface: Returns the type of the surface : Plane, Cylinder,"
+      ],
+      [
+        270,
+        273,
+        "BRepAdaptor_Surface: Warning : this will make a copy of the"
+      ],
+      [
+        280,
+        283,
+        "BRepAdaptor_Surface: only for SurfaceOfExtrusion and SurfaceOfRevolution"
+      ]
+    ],
+    "occt_brepbuilderapi_makeface": [
+      [
+        37,
+        61,
+        "BRepBuilderAPI_MakeFace: Provides methods to build faces."
+      ],
+      [
+        137,
+        140,
+        "BRepBuilderAPI_MakeFace: Find a surface from the wire and make a face."
+      ],
+      [
+        169,
+        172,
+        "BRepBuilderAPI_MakeFace: Make a face from a Surface and a wire."
+      ],
+      [
+        177,
+        219,
+        "BRepBuilderAPI_MakeFace: Adds the wire <W> in the face <F>"
+      ],
+      [
+        222,
+        226,
+        "BRepBuilderAPI_MakeFace: Initializes (or reinitializes) the"
+      ],
+      [
+        229,
+        237,
+        "BRepBuilderAPI_MakeFace: Initializes (or reinitializes) the construction of a face on"
+      ],
+      [
+        242,
+        251,
+        "BRepBuilderAPI_MakeFace: Initializes (or reinitializes) the construction of a face on"
+      ],
+      [
+        259,
+        271,
+        "BRepBuilderAPI_MakeFace: Adds the wire W to the constructed face as a hole."
+      ],
+      [
+        277,
+        282,
+        "BRepBuilderAPI_MakeFace: Returns the construction status"
+      ]
+    ],
+    "occt_breplib": [
+      [
+        41,
+        47,
+        "BRepLib: The BRepLib package provides general utilities for"
+      ],
+      [
+        53,
+        56,
+        "BRepLib: Computes the max distance between edge"
+      ],
+      [
+        68,
+        71,
+        "BRepLib: checks if the Edge is same range IGNORING"
+      ],
+      [
+        75,
+        82,
+        "BRepLib: will make all the curve representation have"
+      ],
+      [
+        86,
+        90,
+        "BRepLib: Computes the 3d curve for the edge  <E> if it does"
+      ],
+      [
+        97,
+        99,
+        "BRepLib: Computes  the 3d curves  for all the  edges of <S>"
+      ],
+      [
+        114,
+        115,
+        "BRepLib: Builds pcurve of edge on face if the surface is plane, but does not up"
+      ],
+      [
+        133,
+        140,
+        "BRepLib: Checks if the edge has a  Tolerance smaller than -- --"
+      ],
+      [
+        145,
+        153,
+        "BRepLib: -- Checks all the edges of the shape whose -- -- --"
+      ],
+      [
+        159,
+        162,
+        "BRepLib: Computes new 2d curve(s)  for the edge <theEdge> to have"
+      ],
+      [
+        166,
+        174,
+        "BRepLib: Computes new 2d curve(s)  for the edge <theEdge> to have"
+      ],
+      [
+        180,
+        183,
+        "BRepLib: Computes new 2d curve(s) for all the edges of  <S>"
+      ],
+      [
+        188,
+        195,
+        "BRepLib: Computes new 2d curve(s) for all the edges of  <S>"
+      ],
+      [
+        201,
+        204,
+        "BRepLib: Replaces tolerance   of  FACE EDGE VERTEX  by  the"
+      ],
+      [
+        209,
+        216,
+        "BRepLib: Replaces tolerance   of  FACE EDGE VERTEX  by  the"
+      ],
+      [
+        222,
+        223,
+        "BRepLib: Checks tolerances of edges (including inner points) and vertices"
+      ],
+      [
+        226,
+        228,
+        "BRepLib: Orients the solid forward  and the  shell with the"
+      ],
+      [
+        238,
+        241,
+        "BRepLib: Encodes the Regularity of edges on a Shape."
+      ],
+      [
+        245,
+        248,
+        "BRepLib: Encodes the Regularity of edges in list <LE> on the shape <S>"
+      ],
+      [
+        253,
+        256,
+        "BRepLib: Encodes the Regularity between <F1> and <F2> by <E>"
+      ],
+      [
+        293,
+        297,
+        "BRepLib: For an edge defined by 3d curve and tolerance and vertices defined by "
+      ],
+      [
+        309,
+        311,
+        "BRepLib: Finds a range of 3d curve of the edge not covered by vertices toleranc"
+      ],
+      [
+        316,
+        323,
+        "BRepLib: Enlarges the face on the given value."
+      ]
+    ],
+    "occt_breplib_find_surface": [
+      [
+        28,
+        47,
+        "BRepLib_FindSurface: Provides an  algorithm to find  a Surface  through a"
+      ],
+      [
+        55,
+        62,
+        "BRepLib_FindSurface: Computes the Surface from the edges of  <S> with the"
+      ]
+    ],
+    "occt_geomconvert_approx_surface": [
+      [
+        27,
+        29,
+        "GeomConvert_ApproxSurface: A framework to convert a surface to a BSpline"
+      ],
+      [
+        35,
+        45,
+        "GeomConvert_ApproxSurface: Constructs a surface approximation framework defined by"
+      ],
+      [
+        55,
+        65,
+        "GeomConvert_ApproxSurface: Constructs a surface approximation framework defined by"
+      ],
+      [
+        81,
+        83,
+        "GeomConvert_ApproxSurface: Returns true if the approximation did come out with a result that"
+      ],
+      [
+        86,
+        89,
+        "GeomConvert_ApproxSurface: Returns the greatest distance between a point on the"
+      ]
+    ],
+    "occt_geomplate_build_plate_surface": [
+      [
+        44,
+        52,
+        "GeomPlate_BuildPlateSurface: This class provides an algorithm for constructing such a plate surface"
+      ],
+      [
+        58,
+        67,
+        "GeomPlate_BuildPlateSurface: Constructor  compatible  with  the  old  version"
+      ],
+      [
+        89,
+        114,
+        "GeomPlate_BuildPlateSurface: Initializes the BuildPlateSurface framework for"
+      ],
+      [
+        138,
+        143,
+        "GeomPlate_BuildPlateSurface: Calls the algorithm and computes the plate surface using"
+      ],
+      [
+        163,
+        165,
+        "GeomPlate_BuildPlateSurface: Returns the result of the computation. This surface can"
+      ],
+      [
+        171,
+        176,
+        "GeomPlate_BuildPlateSurface: Allows you to ensure that the array of curves returned by"
+      ],
+      [
+        179,
+        180,
+        "GeomPlate_BuildPlateSurface: Extracts the array of curves on the plate surface which"
+      ],
+      [
+        183,
+        186,
+        "GeomPlate_BuildPlateSurface: Returns the order of the curves in the array returned by"
+      ],
+      [
+        209,
+        211,
+        "GeomPlate_BuildPlateSurface: Evaluates the distance, the angle between normals, and the \"courbure\""
+      ]
+    ],
+    "occt_shapeanalysis_surface": [
+      [
+        33,
+        57,
+        "ShapeAnalysis_Surface: Complements standard tool Geom_Surface by providing additional"
+      ],
+      [
+        86,
+        92,
+        "ShapeAnalysis_Surface: Returns 3D distance found by one of the following methods."
+      ],
+      [
+        103,
+        105,
+        "ShapeAnalysis_Surface: Returns True if the surface has singularities for the given"
+      ],
+      [
+        108,
+        110,
+        "ShapeAnalysis_Surface: Returns the number of singularities for the given precision"
+      ],
+      [
+        113,
+        129,
+        "ShapeAnalysis_Surface: Returns the characteristics of the singularity specified by"
+      ],
+      [
+        139,
+        142,
+        "ShapeAnalysis_Surface: Returns True if there is at least one surface boundary which"
+      ],
+      [
+        145,
+        150,
+        "ShapeAnalysis_Surface: Returns True if there is at least one surface iso-line which"
+      ],
+      [
+        160,
+        171,
+        "ShapeAnalysis_Surface: Projects a point <P3d> on a singularity by computing"
+      ],
+      [
+        177,
+        181,
+        "ShapeAnalysis_Surface: Checks points at the beginning (direct is True) or end"
+      ],
+      [
+        188,
+        200,
+        "ShapeAnalysis_Surface: Returns True if straight pcurve going from point p2d1 to p2d2"
+      ],
+      [
+        224,
+        238,
+        "ShapeAnalysis_Surface: Tells if the Surface is spatially closed in U with given"
+      ],
+      [
+        241,
+        255,
+        "ShapeAnalysis_Surface: Tells if the Surface is spatially closed in V with given"
+      ],
+      [
+        258,
+        265,
+        "ShapeAnalysis_Surface: Computes the parameters in the surface parametrical space of"
+      ],
+      [
+        268,
+        275,
+        "ShapeAnalysis_Surface: Projects a point P3D on the surface."
+      ],
+      [
+        281,
+        289,
+        "ShapeAnalysis_Surface: Tries a refinement of an already computed couple (U,V) by"
+      ],
+      [
+        345,
+        360,
+        "ShapeAnalysis_Surface: Computes singularities on the surface."
+      ]
+    ],
+    "occt_shapefix_edge": [
+      [
+        42,
+        48,
+        "ShapeFix_Edge: Fixing invalid edge."
+      ],
+      [
+        56,
+        57,
+        "ShapeFix_Edge: Returns the projector used for recomputing missing pcurves"
+      ],
+      [
+        63,
+        70,
+        "ShapeFix_Edge: Removes the pcurve(s) of the edge if it does not match the"
+      ],
+      [
+        75,
+        78,
+        "ShapeFix_Edge: Removes 3d curve of the edge if it does not match the vertices"
+      ],
+      [
+        101,
+        117,
+        "ShapeFix_Edge: Adds pcurve(s) of the edge if missing (by projecting 3d curve)"
+      ],
+      [
+        125,
+        132,
+        "ShapeFix_Edge: Tries to build 3d curve of the edge if missing"
+      ],
+      [
+        138,
+        145,
+        "ShapeFix_Edge: Increases the tolerances of the edge vertices to comprise"
+      ],
+      [
+        150,
+        160,
+        "ShapeFix_Edge: Fixes edge if pcurve is directed opposite to 3d curve"
+      ],
+      [
+        165,
+        197,
+        "ShapeFix_Edge: Tries to make edge SameParameter and sets corresponding"
+      ]
+    ],
+    "occt_shapefix_face": [
+      [
+        47,
+        51,
+        "ShapeFix_Face: This operator allows to perform various fixes on face"
+      ],
+      [
+        140,
+        142,
+        "ShapeFix_Face: Returns a face which corresponds to the current state"
+      ],
+      [
+        145,
+        146,
+        "ShapeFix_Face: Returns resulting shape (Face or Shell if split)"
+      ],
+      [
+        149,
+        151,
+        "ShapeFix_Face: Add a wire to current face using BRep_Builder."
+      ],
+      [
+        154,
+        165,
+        "ShapeFix_Face: Performs all the fixes, depending on modes"
+      ],
+      [
+        168,
+        174,
+        "ShapeFix_Face: Fixes orientation of wires on the face"
+      ],
+      [
+        177,
+        185,
+        "ShapeFix_Face: Fixes orientation of wires on the face"
+      ],
+      [
+        188,
+        193,
+        "ShapeFix_Face: Adds natural boundary on face if it is missing."
+      ],
+      [
+        196,
+        200,
+        "ShapeFix_Face: Detects and fixes the special case when face on a closed"
+      ],
+      [
+        203,
+        206,
+        "ShapeFix_Face: Detects wires with small area (that is less than"
+      ],
+      [
+        209,
+        210,
+        "ShapeFix_Face: Detects if wire has a loop and fixes this situation by splitting on th"
+      ],
+      [
+        213,
+        214,
+        "ShapeFix_Face: Detects and fixes the special case when face has more than one wire"
+      ],
+      [
+        225,
+        229,
+        "ShapeFix_Face: Fixes topology for a specific case when face is composed"
+      ],
+      [
+        232,
+        243,
+        "ShapeFix_Face: Returns the status of last call to Perform()"
+      ]
+    ],
+    "occt_shapefix_shape": [
+      [
+        81,
+        88,
+        "ShapeFix_Shape: Returns the status of the last Fix."
+      ],
+      [
+        135,
+        137,
+        "ShapeFix_Shape: Fixes same parameterization problem on the passed shape"
+      ]
+    ],
+    "occt_shapefix_wire": [
+      [
+        39,
+        86,
+        "ShapeFix_Wire: This class provides a set of tools for repairing a wire."
+      ],
+      [
+        94,
+        95,
+        "ShapeFix_Wire: Create new object with default flags and prepare it for use"
+      ],
+      [
+        112,
+        115,
+        "ShapeFix_Wire: Load analyzer with all the data already prepared"
+      ],
+      [
+        252,
+        266,
+        "ShapeFix_Wire: This method performs all the available fixes."
+      ],
+      [
+        269,
+        270,
+        "ShapeFix_Wire: Performs an analysis and reorders edges in the wire using class WireOr"
+      ],
+      [
+        277,
+        280,
+        "ShapeFix_Wire: Applies FixConnected(num) to all edges in the wire"
+      ],
+      [
+        283,
+        292,
+        "ShapeFix_Wire: Groups the fixes dealing with 3d and pcurves of the edges."
+      ],
+      [
+        295,
+        297,
+        "ShapeFix_Wire: Applies FixDegenerated(num) to all edges in the wire"
+      ],
+      [
+        300,
+        304,
+        "ShapeFix_Wire: Applies FixSelfIntersectingEdge(num) and"
+      ],
+      [
+        307,
+        314,
+        "ShapeFix_Wire: Applies FixLacking(num) to all edges in the wire"
+      ],
+      [
+        317,
+        321,
+        "ShapeFix_Wire: Fixes a wire to be well closed"
+      ],
+      [
+        336,
+        342,
+        "ShapeFix_Wire: Fixes Null Length Edge to be removed"
+      ],
+      [
+        347,
+        351,
+        "ShapeFix_Wire: Fixes connected edges (preceding and current)"
+      ],
+      [
+        355,
+        368,
+        "ShapeFix_Wire: Fixes a seam edge"
+      ],
+      [
+        371,
+        382,
+        "ShapeFix_Wire: Fixes edges which have pcurves shifted by whole parameter"
+      ],
+      [
+        385,
+        389,
+        "ShapeFix_Wire: Fixes Degenerated Edge"
+      ],
+      [
+        392,
+        397,
+        "ShapeFix_Wire: Fixes Lacking Edge"
+      ],
+      [
+        403,
+        405,
+        "ShapeFix_Wire: Fixes gap between ends of 3d curves on num-1 and num-th edges."
+      ],
+      [
+        409,
+        411,
+        "ShapeFix_Wire: Fixes gap between ends of pcurves on num-1 and num-th edges."
+      ],
+      [
+        439,
+        444,
+        "ShapeFix_Wire: Querying the status of performed API fixing procedures"
+      ],
+      [
+        449,
+        454,
+        "ShapeFix_Wire: Queries the status of last call to methods Fix... of"
+      ],
+      [
+        463,
+        465,
+        "ShapeFix_Wire: Updates WireData if some replacements are made"
+      ],
+      [
+        517,
+        526,
+        "ShapeFix_Wire: Detect and fix self-intersecting pcurve of edge <num>."
+      ],
+      [
+        529,
+        534,
+        "ShapeFix_Wire: Test if two consequent edges are intersecting and fix it"
+      ],
+      [
+        537,
+        539,
+        "ShapeFix_Wire: Tests if two edges <num1> and <num2> are intersecting and"
+      ]
+    ]
+  },
+  "selection_status": "assistant_selected_pending_student_review",
+  "new_source_filter": "Contiguous Doxygen //! blocks, at least 100 normalized characters and 2 lines; exact duplicate text removed; candidate pool pending domain review.",
+  "editorial_exclusions": "Generic mutable flag/mode getters, unrelated face sorting, triangulation normals/deflection, and bounding-sphere helpers removed from development corpus."
 }

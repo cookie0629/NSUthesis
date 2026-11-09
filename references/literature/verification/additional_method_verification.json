@@ -1,0 +1,154 @@
+[
+  {
+    "id": "rrf_2009",
+    "doi": "10.1145/1571941.1572114",
+    "url": "https://api.crossref.org/works/10.1145%2F1571941.1572114",
+    "status": "verified_metadata",
+    "title": "Reciprocal rank fusion outperforms condorcet and individual rank learning methods",
+    "authors": [
+      "Gordon V. Cormack",
+      "Charles L A Clarke",
+      "Stefan Buettcher"
+    ],
+    "published": [
+      [
+        2009,
+        7,
+        19
+      ]
+    ],
+    "container": [
+      "Proceedings of the 32nd international ACM SIGIR conference on Research and development in information retrieval"
+    ],
+    "retrieved_at": "2026-10-30T09:38:55.699189+00:00",
+    "local_path": "references/literature/verification/rrf_2009_crossref.json",
+    "sha256": "cb7a73e67ef1f6d75a1696d9329be752b86f247c5cc49af468acc571c96b7ca2"
+  },
+  {
+    "id": "ndcg_2002",
+    "doi": "10.1145/582415.582418",
+    "url": "https://api.crossref.org/works/10.1145%2F582415.582418",
+    "status": "verified_metadata",
+    "title": "Cumulated gain-based evaluation of IR techniques",
+    "authors": [
+      "Kalervo Järvelin",
+      "Jaana Kekäläinen"
+    ],
+    "published": [
+      [
+        2002,
+        10
+      ]
+    ],
+    "container": [
+      "ACM Transactions on Information Systems"
+    ],
+    "retrieved_at": "2026-10-30T09:38:56.405826+00:00",
+    "local_path": "references/literature/verification/ndcg_2002_crossref.json",
+    "sha256": "3e45921664d01357fe81af62b31b509a538a6aa0aaf9468cd840e530e423d06a"
+  },
+  {
+    "id": "query_expansion_2012",
+    "doi": "10.1145/2071389.2071390",
+    "url": "https://api.crossref.org/works/10.1145%2F2071389.2071390",
+    "status": "verified_metadata",
+    "title": "A Survey of Automatic Query Expansion in Information Retrieval",
+    "authors": [
+      "Claudio Carpineto",
+      "Giovanni Romano"
+    ],
+    "published": [
+      [
+        2012,
+        1
+      ]
+    ],
+    "container": [
+      "ACM Computing Surveys"
+    ],
+    "retrieved_at": "2026-10-30T09:38:57.333541+00:00",
+    "local_path": "references/literature/verification/query_expansion_2012_crossref.json",
+    "sha256": "d09e6f76cce6972b65e37b9ea4612a5825d9d195260f717fbbd5f9d985ae061a"
+  },
+  {
+    "id": "dpr_2020",
+    "doi": "10.18653/v1/2020.emnlp-main.550",
+    "url": "https://api.crossref.org/works/10.18653%2Fv1%2F2020.emnlp-main.550",
+    "status": "verified_metadata",
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "authors": [
+      "Vladimir Karpukhin",
+      "Barlas Oguz",
+      "Sewon Min",
+      "Patrick Lewis",
+      "Ledell Wu",
+      "Sergey Edunov",
+      "Danqi Chen",
+      "Wen-tau Yih"
+    ],
+    "published": [
+      [
+        2020
+      ]
+    ],
+    "container": [
+      "Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+    ],
+    "retrieved_at": "2026-10-30T09:38:57.891189+00:00",
+    "local_path": "references/literature/verification/dpr_2020_crossref.json",
+    "sha256": "92e9706ad6c27dc4b361841e8a6e654c3dd6ad8730dd0198d396e5c93f4d0463"
+  },
+  {
+    "id": "nurbs_book",
+    "doi": "10.1007/978-3-642-59223-2",
+    "url": "https://api.crossref.org/works/10.1007%2F978-3-642-59223-2",
+    "status": "verified_metadata",
+    "title": "The NURBS Book",
+    "authors": [
+      "Les Piegl",
+      "Wayne Tiller"
+    ],
+    "published": [
+      [
+        1997
+      ]
+    ],
+    "container": [
+      "Monographs in Visual Communication"
+    ],
+    "retrieved_at": "2026-10-30T09:38:58.443817+00:00",
+    "local_path": "references/literature/verification/nurbs_book_crossref.json",
+    "sha256": "e24cffbb41282c2ab6105e743843f4dca040c21cd71152fea6d7b2a77048e4da"
+  },
+  {
+    "id": "colbert_2020",
+    "doi": "10.1145/3397271.3401075",
+    "url": "https://api.crossref.org/works/10.1145%2F3397271.3401075",
+    "status": "verified_metadata",
+    "title": "ColBERT",
+    "authors": [
+      "Omar Khattab",
+      "Matei Zaharia"
+    ],
+    "published": [
+      [
+        2020,
+        7,
+        25
+      ]
+    ],
+    "container": [
+      "Proceedings of the 43rd International ACM SIGIR Conference on Research and Development in Information Retrieval"
+    ],
+    "retrieved_at": "2026-10-30T09:38:59.163981+00:00",
+    "local_path": "references/literature/verification/colbert_2020_crossref.json",
+    "sha256": "45e93fa20441c384770b26823e764b95477f76fcdf11ee5ae53ea1fea6d47fe8"
+  },
+  {
+    "id": "e5_2024",
+    "doi": "10.48550/arXiv.2402.05672",
+    "url": "https://api.crossref.org/works/10.48550%2FarXiv.2402.05672",
+    "status": "pending",
+    "reason": "HTTP Error 404: Not Found"
+  }
+]

@@ -1,6 +1,6 @@
-# 第一轮原型：安装、运行与复现
+# 检索系统：安装、运行与复现
 
-版本：2026-10-22。已实测 Windows、Python 3.13.17；业务代码与测试仅使用标准库。当前为 BM25 开发原型，不包含向量模型、LLM 或 OCCT 几何算法执行环境。
+更新：2026-10-30。已实测 Windows、Python 3.13.17。K 使用标准库；V、H 和本体增强方法依赖固定版本的本地 ONNX E5。俄英翻译使用独立固定版本的 Marian 模型和本地 CPU。当前没有人工标签或正式指标。
 
 ## 环境
 
@@ -30,7 +30,19 @@ Python Launcher 中原有 3.13 注册路径无法启动。曾尝试官方签名�
 & .\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
 ```
 
-`search` 输出 JSON，包含原始问题、排名、原文、得分、来源标题、链接和行号；`--output` 拒绝覆盖已有文件。`demo` 使用十道英文开发题，每次创建独立目录，保存 manifest、逐问题结果与词项匹配数量。该数量不是准确率、召回率或相关性判断。
+首次使用向量和翻译功能，还需在 `.venv` 安装 `requirements-vector.txt` 和 `requirements-translation.txt`，运行 `scripts/download_model.py` 与 `scripts/download_translation_model.py`，然后执行：
+
+```powershell
+& .\.venv\Scripts\python.exe -B -m nurbs_knowledge prepare-index
+& .\.venv\Scripts\python.exe -B -m nurbs_knowledge search --method V --query "surface singularity"
+& .\.venv\Scripts\python.exe -B -m nurbs_knowledge search --method 'H+T+R' --query "SameParameter edge tolerance" --top-k 5
+& .\.venv\Scripts\python.exe -B -m nurbs_knowledge demo --method 'H+R'
+& .\.venv\Scripts\python.exe -B -m nurbs_knowledge translate --query "Как проверить поверхность?"
+```
+
+六组 `--method` 为 `K`、`V`、`H`、`H+T`、`H+R`、`H+T+R`。K 是 BM25，V 是 E5 余弦，H 是等权 RRF；T 最多三项术语，R 只从原问题链接概念并沿有原文证据的一跳关系回取片段。增强组每题最多融合 100 个候选，预留的扩展位置未用完时由原始 H 结果补足。`trace` 记录概念、扩展词、关系路径和实际候选数。
+
+`search` 输出 JSON，包含原始问题、排名、原文、得分、来源标题、链接和行号；`--output` 拒绝覆盖已有文件。`demo` 使用十道英文开发题，每次创建独立目录，保存 manifest、逐问题结果与路径。返回条数不是准确率、召回率或相关性判断。
 
 退出码：0 表示命令正常完成（包括无匹配）；1 表示语料或问题校验失败；2 表示参数、配置、输出文件等错误。空问题或纯标点问题报错；无共同词项的有效问题返回 `no_match` 和空列表。
 
@@ -46,12 +58,12 @@ Python Launcher 中原有 3.13 注册路径无法启动。曾尝试官方签名�
 
 下载脚本保留成功和失败状态，不绕过 HTTPS 证书校验。构建脚本要求下载提交与片段选择中的固定提交一致；核对原始文件及许可哈希后才写出来源登记和片段。已有运行目录不会被重建命令修改。重新下载会更新工作区的获取时间和书目核验清单，应保留需要比较的旧清单副本。
 
-当前校验器针对本轮数据支持固定 GitHub URL 加 `#Lstart-Lend` 的源码注释定位，并逐字比对原文。网页锚点、PDF 页码等是后续扩展，不能直接混入现有格式。
+当前校验器支持固定 GitHub URL 加 `#Lstart-Lend` 的源码注释定位，并逐字比对原文。网页锚点、PDF 页码等不能直接混入现有格式。语料重建会覆盖人工复核状态；正式复核后应保留冻结快照，不再重建。
 
 ## 排序与限制
 
-每个片段的正文单独参与 BM25；标题是定位元数据，本轮不参与打分。文档与查询均执行 NFKC、casefold 和 Unicode `\w+` 分词，保留下划线；不做停用词过滤、词干化、翻译或术语扩展。原文仅移除 `//!` 标记并统一换行和 NFC，以保留引用内容。
+每个片段的正文单独参与 BM25；标题是定位元数据，不参与打分。文档与查询均执行 NFKC、casefold 和 Unicode `\w+` 分词，保留下划线；不做停用词过滤或词干化。原文仅移除 `//!` 标记并统一换行和 NFC，以保留引用内容。
 
 采用 `idf = log(1 + (N - df + 0.5)/(df + 0.5))`，`k1=1.5`，`b=0.75`。查询词去重，文档长度以本程序词项数计算，不能等同于嵌入模型 token 数。按得分降序、片段 ID 升序排序，仅保留正分结果。参数是初始默认值，未调优。
 
-计时分别记录启动后的校验/索引构建时间与查询分词/打分时间；不包含完整进程启动时间。这里只保存开发演示，不进行正式三次预热效率比较，也不输出 nDCG 等需要人工标签的指标。
+开发演示计时包含查询编码与排序，不含启动和索引构建。正式运行预热后重复三次，保存每次耗时与中位数。项目负责人整体认可来源、本体、30 道测试题和十组俄英配对题后，`freeze` 已生成 `experiments/protocols/freeze_20261030T100547Z_de7c5f9f/freeze.json`。`eval-run` 的 180 条英文结果在 `experiments/runs/formal_20261030T100656Z_b37dc5fd/`；`make-pool` 已生成 548 条盲化片段及空标签模板。可打开同目录 `annotation.html` 离线标注。只有填满人工标签后才能执行 `score --run-dir ... --labels ...`。`translate-pairs --freeze ...` 已单列运行，不并入英文主比较。

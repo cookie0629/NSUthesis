@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ontology_qe_2018",
+    "arxiv_id": "1807.05579",
+    "url": "https://arxiv.org/pdf/1807.05579",
+    "status": "downloaded",
+    "sha256": "39cf61b5674a7b1b71967ee2b0a3b5b33303a6f2a97040a1394c38a3d54cb067",
+    "bytes": 775125,
+    "local_path": "references\\literature\\fulltext\\ontology_qe_2018.pdf"
+  },
+  {
+    "id": "ontology_wsd_2010",
+    "arxiv_id": "1003.1460",
+    "url": "https://arxiv.org/pdf/1003.1460",
+    "status": "downloaded",
+    "sha256": "457028d06f93fda95c768bc2ad3a7a58e4ef627f18d77824e7fd72ae97b002a6",
+    "bytes": 915513,
+    "local_path": "references\\literature\\fulltext\\ontology_wsd_2010.pdf"
+  }
+]

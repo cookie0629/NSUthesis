@@ -1,0 +1,10 @@
+{
+  "max_expansion_terms": 3,
+  "expansion_search_depth": 20,
+  "term_candidate_slots": 20,
+  "relation_candidate_slots": 20,
+  "max_relation_hops": 1,
+  "relation_direction": "outgoing",
+  "relation_evidence_gate": "evidence_verified",
+  "formal_review_gate": "human_approved"
+}

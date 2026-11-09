@@ -1,0 +1,8 @@
+{
+  "method": "rrf",
+  "rrf_k": 60,
+  "candidate_budget": 100,
+  "lexical_candidates": 50,
+  "vector_candidates": 50,
+  "weights": {"K": 1.0, "V": 1.0}
+}

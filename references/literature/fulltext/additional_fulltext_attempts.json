@@ -1,0 +1,52 @@
+[
+  {
+    "id": "rrf_author",
+    "url": "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
+    "status": "downloaded",
+    "http_status": 200,
+    "kind": "pdf",
+    "bytes": 66196,
+    "local_path": "references\\literature\\fulltext\\rrf_author.pdf",
+    "sha256": "5c1f9f1fe0d80f67d82041bbe151ea17437bc7a7d9a920564cf122d1b09eafb5"
+  },
+  {
+    "id": "e5_ar5iv",
+    "url": "https://ar5iv.labs.arxiv.org/html/2402.05672",
+    "status": "downloaded",
+    "http_status": 200,
+    "kind": "html",
+    "bytes": 113407,
+    "local_path": "references\\literature\\fulltext\\e5_ar5iv.html",
+    "sha256": "78adf5994bf35112b6bab2f985315302f26f1b9713a3f51c7e3fc61a7de72d8c"
+  },
+  {
+    "id": "colbert_ar5iv",
+    "url": "https://ar5iv.labs.arxiv.org/html/2004.12832",
+    "status": "downloaded",
+    "http_status": 200,
+    "kind": "html",
+    "bytes": 204682,
+    "local_path": "references\\literature\\fulltext\\colbert_ar5iv.html",
+    "sha256": "731a957a0e7f580af8764695175499237767fdebf154e0b5c30ebddef8dc3a57"
+  },
+  {
+    "id": "e5_arxiv_pdf",
+    "url": "https://arxiv.org/pdf/2402.05672",
+    "status": "downloaded",
+    "http_status": 200,
+    "kind": "pdf",
+    "bytes": 193074,
+    "local_path": "references\\literature\\fulltext\\e5_arxiv_pdf.pdf",
+    "sha256": "f78a7e7afa9754123a5dd1ce970d65b253793e2fa77a5076cf4ea289ebf123c8"
+  },
+  {
+    "id": "colbert_arxiv_pdf",
+    "url": "https://arxiv.org/pdf/2004.12832",
+    "status": "downloaded",
+    "http_status": 200,
+    "kind": "pdf",
+    "bytes": 4918165,
+    "local_path": "references\\literature\\fulltext\\colbert_arxiv_pdf.pdf",
+    "sha256": "2e487d9b96e3c2e5e286d843e98a066adc0442faa3a6e8ddbd1771221bf9ae14"
+  }
+]

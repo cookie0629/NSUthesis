@@ -7,10 +7,43 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from src.nurbs_knowledge.common import comment_text, sha256_file, text_hash  # noqa: E402
+from nurbs_knowledge.common import comment_text, sha256_file, text_hash  # noqa: E402
+
+
+def split_for_e5(lines: list[str], start: int, end: int, tokenizer, max_tokens: int = 512):
+    """Keep exact source-line spans; split long Doxygen blocks without truncation."""
+    def fits(first: int, last: int) -> bool:
+        text = comment_text(lines[first - 1:last])
+        return len(tokenizer.encode("passage: " + text).ids) <= max_tokens
+
+    if fits(start, end):
+        return [(start, end)]
+    spans = []
+    first = start
+    while first <= end:
+        last = first
+        while last <= end and fits(first, last):
+            last += 1
+        if last == first:
+            raise ValueError(f"Source line {first} alone exceeds E5 token limit")
+        last -= 1
+        if last < end:
+            # Prefer a complete source sentence in the latter half of the span.
+            floor = first + (last - first) // 2
+            for candidate in range(last, floor - 1, -1):
+                stripped = lines[candidate - 1].strip()
+                if stripped.endswith((".", ";", ":")) or stripped == "//!":
+                    last = candidate
+                    break
+        spans.append((first, last))
+        first = last + 1
+    return spans
 
 
 def main() -> None:
+    from tokenizers import Tokenizer
+
+    tokenizer = Tokenizer.from_file(str(ROOT / "models/e5-small/onnx/tokenizer.json"))
     evidence = ROOT / "references/literature/verification"
     manifest = json.loads((evidence / "occt_download_manifest.json").read_text(encoding="utf-8"))
     selection = json.loads((ROOT / "configs/occt_excerpt_selection.json").read_text(encoding="utf-8"))
@@ -36,7 +69,7 @@ def main() -> None:
             "publisher": "Open CASCADE SAS / Open-Cascade-SAS/OCCT", "canonical_url": url,
             "retrieved_at": record["retrieved_at"], "language": "en", "product_version": record["product_version"],
             "license_name": "LGPL-2.1 with OCCT exception 1.0", "license_url": files["license"]["url"],
-            "permission_status": "approved", "permitted_use": "Local research, verbatim comment extraction, local indexing; retain notices and license; no public distribution prepared",
+            "permission_status": "approved", "human_review_status": "pending_human_review", "permitted_use": "Local research, verbatim comment extraction, local indexing; retain notices and license; no public distribution prepared",
             "local_path": record["local_path"], "content_sha256": record["content_sha256"],
             "license_local_path": license_file.relative_to(ROOT).as_posix(), "license_sha256": sha256_file(license_file),
             "exception_local_path": exception_file.relative_to(ROOT).as_posix(), "exception_sha256": sha256_file(exception_file),
@@ -45,10 +78,14 @@ def main() -> None:
             "notes": "Approval is for this local workflow based on explicit file notices; assistant checked, no independent human license review. Not website-documentation licensing."
         })
         for start, end, title in ranges:
-            text = comment_text(lines[start - 1:end])
-            chunks.append({"chunk_id": f"{source_id}_L{start:04d}_L{end:04d}", "source_id": source_id,
-                           "section_title": title, "locator": f"{url}#L{start}-L{end}", "text": text,
-                           "language": "en", "product_version": record["product_version"], "content_sha256": text_hash(text)})
+            spans = split_for_e5(lines, start, end, tokenizer)
+            for part, (first, last) in enumerate(spans, 1):
+                text = comment_text(lines[first - 1:last])
+                chunks.append({"chunk_id": f"{source_id}_L{first:04d}_L{last:04d}", "source_id": source_id,
+                               "section_title": title if len(spans) == 1 else f"{title} (part {part}/{len(spans)})",
+                               "locator": f"{url}#L{first}-L{last}", "text": text,
+                               "language": "en", "product_version": record["product_version"], "content_sha256": text_hash(text),
+                               "model_token_count": len(tokenizer.encode("passage: " + text).ids)})
     if len({item["content_sha256"] for item in chunks}) != len(chunks):
         raise ValueError("Duplicate selected text; update the curated selection")
     for relative, records in (("data/sources/registry.jsonl", sources), ("data/processed/chunks.jsonl", chunks)):
