@@ -1,8 +1,15 @@
 # 参考资料
 
-- `school/`：学校原始模板和要求。先填写[要求登记](school/requirements.md)。
-- `literature/verification/`：OCCT 许可、固定提交与下载清单、Crossref/ACL/NeurIPS 书目与摘要核验材料，以及 Python 运行时来源记录。
-- `notes/`：使用[阅读笔记模板](notes/reading_template_zh.md)记录阅读收获与核查状态。
-- `bibliography.bib`：四条核实书目：BM25、Sentence-BERT、RAG 以及 OCCT 7.9.0 来源。没有把公开摘要核验写成全文精读。
+- [学校要求](school/requirements.md)：核对已有学校任务书、Word 成品和仍缺失的论文排版要求。
+- [统一书目](bibliography.bib)：方法、几何资料与 OCCT 来源的核实条目。
+- `literature/verification/`：许可、固定提交、模型与 Python 来源清单，以及书目核验材料。
+- `literature/fulltext/`：已取得的论文全文和下载记录；可重建的页面预览图已删除。
+- `notes/`：记录实际读过的内容、页码或原文位置、结论、局限及与本项目的关系。
 
-本轮中文笔记：[BM25](BM25_zh.md)、[Sentence-BERT](Sentence-BERT_zh.md)、[RAG](RAG_zh.md)。其他 NURBS、查询扩展与本体检索文献仍是待核实线索。用于检索系统的资料还须登记到 `data/sources/registry.jsonl` 并处理许可；方法论文的摘要页面没有作为本轮领域语料。
+## 阅读入口
+
+- [全文阅读记录](notes/fulltext_reading_2026-10-30_zh.md)：八篇开放论文的实际核读内容与限制。
+- [BM25](notes/BM25_zh.md)、[Sentence-BERT](notes/Sentence-BERT_zh.md)、[RAG](notes/RAG_zh.md)。
+- [补充方法与书目核验](notes/additional_methods_zh.md)。
+
+元数据核验不等于全文精读。BM25 原著、nDCG、查询扩展综述和 NURBS Book 的全文核读仍需补充。方法论文不会自动进入 OCCT 检索语料；领域来源仍须在 `data/sources/registry.jsonl` 登记版本、定位和许可。

@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "reports/stages/2026-10-22_bm25_brief_ru.md",
+                "file": "docs/01_research_plan_zh.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-10-22_bm25_brief_ru"
+              "title": "01_research_plan_zh"
             }
           }
         ],
@@ -205,6 +205,8 @@
   },
   "active": "77358b9504708442",
   "lastOpenFiles": [
+    "README.md",
+    "reports/stages/2026-10-22_bm25_brief_ru.md",
     "reports/weekly/2026-10-22_weekly_zh.md",
     "reports/weekly/2026-10-06_weekly_zh.md",
     "reports/demos/README.md",
@@ -222,14 +224,12 @@
     "references/notes/reading_template_zh.md",
     "references/school/requirements.md",
     "references/README.md",
-    "reports/stages/2026-10-22_bm25_brief_ru.md",
     "reports/stages/2026-10-06_setup_brief_ru.md",
     "reports/templates/weekly_template_zh.md",
     "reports/templates/stage_template_zh.md",
     "reports/README.md",
     "scripts/README.md",
     "tests/README.md",
-    "thesis/chapters/01_introduction_notes_zh.md",
-    "thesis/chapters/00_outline_ru.md"
+    "thesis/chapters/01_introduction_notes_zh.md"
   ]
 }

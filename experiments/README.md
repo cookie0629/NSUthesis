@@ -1,11 +1,24 @@
-# 正式实验与复现
+# 实验与标签
 
-截至 2026-10-30，材料已获项目负责人整体认可并冻结；英文六组检索和俄语配对检索已经运行。盲化池共有 548 条待标注片段；这里仍没有人工相关性标签或正式效果指标。
+更新：2026-11-23。六组英文检索和独立俄语探索已运行，548 条标签已合并；尚未计算正式检索指标。
 
-1. 审核记录在 `../references/review/2026-10-30_approval_record.json`，原复核包保留。冻结清单已写入 `protocols/freeze_20261030T100547Z_de7c5f9f/freeze.json`，含代码、语料、本体、问题、配置及向量缓存 SHA-256；之后改动这些文件会使正式命令失败。
-2. 英文主运行在 `runs/formal_20261030T100656Z_b37dc5fd/`：同一语料与前十返回数下运行六组，保存 180 条逐题结果、三次预热后耗时和结构审计。排序前独立查找的 30 个证据候选保存在 `../data/evaluation/independent_evidence.jsonl`。
-3. 俄语探索在 `runs/ru_explore_20261030T100837Z_98fd6477/`：十组俄语、自动英文和原英文问题在 H 上的结果；单列分析。
-4. 六组前十与独立证据已经去重、打乱，得到 `runs/formal_20261030T100656Z_b37dc5fd/blinded_pool.jsonl` 和空 `judgments_template.jsonl`。可直接打开同目录 `annotation.html` 离线逐条标注，页面隐藏系统来源并支持导出草稿、恢复进度和导出完整 JSONL。
-5. 学生逐条填写 `grade`（0/1/2）、`rationale`、`annotator` 和带时区的 `reviewed_at`。标签完整后运行 `python -m nurbs_knowledge score --run-dir <目录> --labels <文件>`；输出 `metrics.json`、逐题 CSV 和可由原始结果重算的 SVG。缺标签会报错，不把空项视为 0。
+## 当前文件
 
-本项目指标中的 Recall@10 以已标注池为分母。仅一位标注者时报告必须说明限制。图表与结论应从 `retrieval.jsonl`、人工标签和 `metrics.json` 生成，不能手工写入未经计算的提升数值。
+| 入口 | 内容 |
+| --- | --- |
+| [冻结清单](protocols/freeze_20261030T100547Z_de7c5f9f/freeze.json) | 55 个代码、配置、数据等文件及向量缓存哈希 |
+| [英文运行清单](runs/formal_20261030T100656Z_b37dc5fd/manifest.json) | 30 题 × 6 方法、每条三次预热后计时 |
+| [原始英文结果](runs/formal_20261030T100656Z_b37dc5fd/retrieval.jsonl) | 180 条题目与方法记录，排序和片段定位 |
+| [盲化池](runs/formal_20261030T100656Z_b37dc5fd/blinded_pool.jsonl) | 去重并打乱后的 548 个题目—片段组合 |
+| [唯一标签文件](runs/formal_20261030T100656Z_b37dc5fd/human_judgments.jsonl) | 548 条当前标签，七字段，作者 zhao，实际来源保留 |
+| [俄语探索清单](runs/ru_explore_20261030T100837Z_98fd6477/manifest.json) | 十组直接俄语、机器译文和对应英文题的独立比较 |
+
+英文正式运行目录仅保留盲化池、检索结果、`manifest.json`、`pool_manifest.json`、`audit.json` 和唯一标签文件。旧标注草稿、子集、复核副本、清单、页面、空模板及一次性打包脚本已删除；原 94 条修订前记录也按用户要求移除，未另建归档。
+
+## 标签与后续评分
+
+字段为 `query_id, chunk_id, grade, rationale, annotator, reviewed_at, author`。0/1/2 标准、实际来源及局限见 [实验规范](../docs/03_evaluation_protocol_zh.md)，文件哈希和整理决定见 [决策记录](../docs/decisions.md)。文件名 human 和 `author="zhao"` 均不代表全人工核验。
+
+现有评分器会固定输出 `human_labels_complete`。后续先适配来源和输出说明，再以本文件计算 nDCG@10、MRR@10、Success@5 与已标注池 Recall@10；本次不运行评分器。池化 Recall 的分母不是全语料真实相关集合。
+
+原冻结清单、英文与俄语检索结果均不改写。材料认可记录保留在 [原审核记录](../references/review/2026-10-30_approval_record.json)。修改冻结代码或数据属于新版本，不改旧清单来掩盖变更。

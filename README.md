@@ -2,54 +2,34 @@
 
 论文题目：**Разработка средств поддержки онтологически обогащенного поиска знаний для моделирования и восстановления NURBS-поверхностей**
 
-中文工作译名：面向 NURBS 曲面建模与恢复的本体增强知识检索支持工具开发。
+为 OCCT 开发者检索可核查的原文证据，比较关键词、向量、混合、术语扩展和关系增强六种方法。当前工作服务于 2026 年 9—12 月阶段项目及后续毕业论文；不额外实现曲面重建算法。
 
-本目录是论文项目的工作根目录。代码、研究资料、数据、实验、论文及阶段汇报均在这里维护。截至 2026-10-30，六组检索方法已在获项目负责人认可的固定材料上完成英文检索运行，OCCT 语料有 17 个来源和 159 个可追溯片段；盲化相关性标注尚未完成。28 项测试通过，尚无正式比较实验结论。实际进度以 [项目状态](docs/project_status.md) 为准。
+## 当前状态
 
-当前完成的是 **2026 年 9—12 月阶段项目**，同时为后续毕业论文积累材料。
+更新：2026-11-23。17 个 OCCT 7.9.0 来源、159 个片段，已完成六组英文正式检索及独立俄语翻译探索。548 条标签已统一为一个 [human_judgments.jsonl](experiments/runs/formal_20261030T100656Z_b37dc5fd/human_judgments.jsonl)，`author` 均为 `zhao`，`annotator` 记录实际标注／复核来源。等级 0/1/2 分别有 440/66/42 条。
 
-## 从这里开始
+现有 28 项测试通过。尚未计算正式检索指标或得出方法增益结论；详细进度和后续工作见 [项目状态](docs/project_status.md) 与 [待办](docs/todo.md)。
 
-| 文件 | 用途 |
-| --- | --- |
-| [现有材料阅读结论](docs/00_context_review_zh.md) | 前置条件、原始材料、发现的缺口 |
-| [目录使用约定](docs/05_workspace_guide_zh.md) | 文件放在哪里、命名及工作流程 |
-| [项目状态与下一步](docs/project_status.md) | 已完成事项、待办与阶段验收 |
-| [安装、运行与复现](docs/06_running_zh.md) | 环境、validate/search/demo 命令、算法与限制 |
-| [本轮演示证据](reports/demos/README.md) | 成功、失败与无匹配案例，以及测试和重复运行记录 |
-| [研究与实施计划](docs/01_research_plan_zh.md) | 研究范围、日程、交付标准和风险处理 |
-| [每周执行与学习指南](docs/02_execution_guide_zh.md) | 第一步怎么做、每周如何推进、验收条件 |
-| [检索实验规范](docs/03_evaluation_protocol_zh.md) | 对照组、测试集、指标、避免数据泄漏 |
-| [来源登记与语料规范](docs/04_corpus_protocol_zh.md) | 文档许可、版本、切分、引用和候选来源 |
-| [研究数据说明](data/README.md) | 首批开发语料、来源依据及人工复核状态 |
-| [论文入口](thesis/README.md) | 俄文提纲、正文与导出位置 |
-| [汇报入口](reports/README.md) | 周报、阶段报告、讲稿、幻灯片与演示 |
-| [决策记录](docs/decisions.md) | 已采用的安排与仍需确认的事项 |
+## 运行命令
 
-执行原则：先让资料可追溯、检索可评估，再加入术语扩展、关系检索和引用式回答。允许得到负面实验结果，不以改动测试集换取提升。
-
-## 工作目录
-
-```text
-VideoServer/
-├── docs/                       研究规范、项目状态、决策和使用说明
-├── references/                 学校要求、文献书目、阅读笔记
-├── src/nurbs_knowledge/        Python 校验、六组检索、翻译与评估命令
-├── scripts/                    数据处理、实验与检查的命令入口
-├── configs/                    检索、翻译配置和原文选段范围
-├── tests/                      算法、来源校验和命令测试
-├── data/                       来源登记、原始资料、片段、本体、开发问题
-├── experiments/                实验协议快照、运行结果、人工标注与图表
-├── thesis/                     论文提纲、章节草稿、插图、最终导出
-└── reports/                    周报、阶段报告、汇报讲稿、幻灯片、演示记录
-```
-
-从本目录直接运行：
+在项目根目录使用已有 Python 环境：
 
 ```powershell
 & .\.venv\Scripts\python.exe -B -m nurbs_knowledge validate
-& .\.venv\Scripts\python.exe -B -m nurbs_knowledge search --query "knot multiplicity continuity"
-& .\.venv\Scripts\python.exe -B -m nurbs_knowledge demo
+& .\.venv\Scripts\python.exe -B -m nurbs_knowledge search --method 'H+T+R' --query 'SameParameter edge tolerance validity' --top-k 5
+& .\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
 ```
 
-下一步是使用 [离线盲化标注页](experiments/runs/formal_20261030T100656Z_b37dc5fd/annotation.html) 完成逐片段标签，再重算指标并完成俄文报告与幻灯片。运行细节见 [复现说明](docs/06_running_zh.md)。开发演示不作为独立测试；没有付费 API 调用。
+K、V、H、H+T、H+R、H+T+R 共用固定语料。首次安装、模型准备和复现步骤见 [运行说明](docs/06_running_zh.md)。已有本地模型和索引无需重新下载。
+
+## 阅读入口
+
+| 入口 | 内容 |
+| --- | --- |
+| [目录与工作流程](docs/05_workspace_guide_zh.md) | 当前目录职责、保存位置和工作习惯 |
+| [实验规范](docs/03_evaluation_protocol_zh.md) | 六组对照、标签字段、指标及来源限制 |
+| [保留的演示](reports/demos/README.md) | 最后六组开发演示和现场演示 |
+| [论文](thesis/README.md) / [汇报](reports/README.md) | 俄文草稿、开题材料和学校文件 |
+| [参考资料](references/README.md) | 文献、阅读笔记、许可与学校要求 |
+| [AI 工作约定](AGENTS.md) | 后续助手应先阅读的项目说明 |
+
