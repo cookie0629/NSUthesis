@@ -12,7 +12,7 @@
 | `docs/02_execution_guide_zh.md`     | 已有 Python/OCCT 基础；每周学习、实现、检查、写作同步 | 编排具体任务，积累可复述的汇报材料       |
 | `docs/03_evaluation_protocol_zh.md` | 独立测试、问题家族隔离、池化标注、nDCG@10、冻结和可复现记录 | 后续数据与程序必须遵守，不能为提升指标改测试题 |
 | `docs/04_corpus_protocol_zh.md`     | 来源许可与版本、片段定位、证据支持的关系审核            | 原始材料进入索引前的质量关卡          |
-| `docs/decisions.md`                 | 已记录导师接受知识检索范围；资源与语言安排；Python 检查记录 | 保存已有决定，补齐缺失细节和后续变更      |
+| 历史 `docs/decisions.md`           | 保存当时的范围、资源与语言决定 | 可从 Git 历史追溯，现行实验版本见 [实验入口](../experiments/README.md) |
 
 ## 2. 沿用的前置条件
 

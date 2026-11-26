@@ -27,4 +27,4 @@
 
 ## 正式实验
 
-英文正式检索及统一标签、俄语探索均见 [实验入口](../../experiments/README.md)。俄语翻译案例分析见 [独立探索说明](../stages/translation_exploration_ru.md)。本目录的十道开发题不能用于独立测试效果结论，当前仍未计算正式检索指标。
+英文正式检索、统一标签和计算结果见 [实验入口](../../experiments/README.md)。本目录保留十道开发题的运行记录。俄语翻译案例见 [独立探索说明](../stages/translation_exploration_ru.md)。

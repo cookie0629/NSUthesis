@@ -19,9 +19,8 @@ from nurbs_knowledge.evaluate.translation import run_translation_exploration
 from nurbs_knowledge.index.bm25 import BM25
 from nurbs_knowledge.index.vector import VectorIndex
 from nurbs_knowledge.ingest.validation import validate_corpus, validate_questions
-from nurbs_knowledge.retrieve.advanced import enhanced_search
-from nurbs_knowledge.retrieve.hybrid import rrf_fuse
 from nurbs_knowledge.retrieve.ontology import Ontology
+from nurbs_knowledge.retrieve.search import Retriever
 from nurbs_knowledge.translate import RussianEnglishTranslator
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -101,38 +100,6 @@ def manifest(root: Path, config: dict, sources: dict, chunks: list[dict], method
             "api_cost_cny": 0, "limitation": "Development queries, no human relevance labels or test metrics"}
 
 
-def retrieve(index: BM25, sources: dict, query: str, top_k: int, method: str = "K",
-             vector: VectorIndex | None = None, hybrid_config: dict | None = None,
-             ontology: Ontology | None = None) -> dict:
-    start = time.perf_counter()
-    trace = {}
-    if method == "K":
-        results = index.search(query, top_k)
-    elif method == "V":
-        if vector is None:
-            raise ValueError("Vector index not loaded")
-        results = vector.search(query, top_k)
-    elif method == "H":
-        if vector is None or hybrid_config is None:
-            raise ValueError("Hybrid components not loaded")
-        lexical = index.search(query, hybrid_config["lexical_candidates"])
-        semantic = vector.search(query, hybrid_config["vector_candidates"])
-        results = rrf_fuse(lexical, semantic, hybrid_config["rrf_k"], top_k)
-    elif method in {"H+T", "H+R", "H+T+R"}:
-        if vector is None or hybrid_config is None or ontology is None:
-            raise ValueError("Enhanced retrieval components not loaded")
-        results, trace = enhanced_search(index, vector, ontology, query, top_k, method, hybrid_config)
-    else:
-        raise ValueError(f"Unsupported method: {method}")
-    elapsed = time.perf_counter() - start
-    for item in results:
-        source = sources[item["source_id"]]
-        item.update(source_title=source["title"], source_url=source["canonical_url"])
-    return {"query": query, "method": method, "top_k": top_k, "trace": trace, "results": results,
-            "status": "matched" if results else "no_match", "search_seconds": elapsed,
-            "timing_scope": "query encoding and ranking; excludes corpus validation and index build"}
-
-
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Traceable NURBS BM25 development prototype")
     parser.add_argument("--root", type=Path, default=ROOT, help="project root, default: source checkout")
@@ -155,9 +122,10 @@ def main(argv: list[str] | None = None) -> int:
     pool.add_argument("--run-dir", type=Path, required=True)
     pool.add_argument("--independent-evidence", type=Path, required=True)
     pool.add_argument("--seed", type=int, default=20261203)
-    score = commands.add_parser("score", help="compute formal metrics from complete human labels")
+    score = commands.add_parser("score", help="compute metrics from a complete labeled pool")
     score.add_argument("--run-dir", type=Path, required=True)
     score.add_argument("--labels", type=Path, required=True)
+    score.add_argument("--output-dir", type=Path, help="new output directory (default: RUN_DIR/scoring)")
     translate = commands.add_parser("translate", help="translate one Russian query with the pinned local model")
     translate.add_argument("--query", required=True)
     translate.add_argument("--output", type=Path)
@@ -183,7 +151,8 @@ def main(argv: list[str] | None = None) -> int:
             print(make_blinded_pool(root, args.run_dir.resolve(), args.independent_evidence.resolve(), args.seed))
             return 0
         if args.command == "score":
-            print(score_run(args.run_dir.resolve(), args.labels.resolve()))
+            print(score_run(args.run_dir.resolve(), args.labels.resolve(),
+                            args.output_dir.resolve() if args.output_dir is not None else None))
             return 0
         if args.command == "translate":
             result = RussianEnglishTranslator(root).translate(args.query)
@@ -198,8 +167,8 @@ def main(argv: list[str] | None = None) -> int:
             config = load_config(root)
             hybrid_config = load_hybrid_config(root)
             index = BM25(chunks, config["k1"], config["b"])
-            print(run_translation_exploration(root, args.freeze.resolve(), translator, retrieve,
-                                              index, vector, sources, hybrid_config))
+            retriever = Retriever(index, sources, vector, hybrid_config)
+            print(run_translation_exploration(root, args.freeze.resolve(), translator, retriever, sources))
             return 0
         if args.command in {"freeze", "eval-run"}:
             ontology = Ontology(root / "data/ontology/seed.json", chunks, sources)
@@ -213,8 +182,8 @@ def main(argv: list[str] | None = None) -> int:
             hybrid_config = load_hybrid_config(root)
             hybrid_config.update(load_ontology_config(root))
             index = BM25(chunks, config["k1"], config["b"])
-            print(run_evaluation(root, args.freeze.resolve(), questions, retrieve, index, vector,
-                                 ontology, sources, hybrid_config))
+            retriever = Retriever(index, sources, vector, hybrid_config, ontology)
+            print(run_evaluation(root, args.freeze.resolve(), questions, retriever))
             return 0
         config = load_config(root)
         method = "V" if args.command == "prepare-index" else args.method
@@ -237,6 +206,7 @@ def main(argv: list[str] | None = None) -> int:
         if top_k <= 0:
             raise ValueError("top_k must be positive")
         index = BM25(chunks, config["k1"], config["b"])
+        retriever = Retriever(index, sources, vector, hybrid_config, ontology)
         setup_seconds = time.perf_counter() - started
         metadata = manifest(root, config, sources, chunks, method, vector)
         if method != "K":
@@ -245,7 +215,7 @@ def main(argv: list[str] | None = None) -> int:
             metadata["hybrid_config"] = hybrid_config
         metadata.update(setup_seconds=setup_seconds, effective_top_k=top_k)
         if args.command == "search":
-            result = retrieve(index, sources, args.query, top_k, method, vector, hybrid_config, ontology)
+            result = retriever.search(args.query, top_k, method)
             result["manifest"] = metadata
             if args.output:
                 write_json(args.output, result)
@@ -257,7 +227,7 @@ def main(argv: list[str] | None = None) -> int:
                 print(error, file=sys.stderr)
             return 1
         records = [{"query_id": q["query_id"], "family_id": q["family_id"], "category": q["category"],
-                    "language": q["language"], **retrieve(index, sources, q["question"], top_k, method, vector, hybrid_config, ontology)} for q in questions]
+                    "language": q["language"], **retriever.search(q["question"], top_k, method)} for q in questions]
         run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + f"_{method.lower()}_" + uuid.uuid4().hex[:8]
         directory = root / "reports/demos" / run_id
         directory.mkdir(parents=True, exist_ok=False)

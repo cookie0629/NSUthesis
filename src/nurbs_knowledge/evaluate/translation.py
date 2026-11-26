@@ -10,8 +10,8 @@ from nurbs_knowledge.common import read_jsonl, sha256_file, write_json
 from nurbs_knowledge.evaluate.workflow import approved_test_questions, human_approved, verify_freeze
 
 
-def run_translation_exploration(root: Path, freeze_path: Path, translator, retrieve_fn,
-                                index, vector, sources: dict, hybrid_config: dict) -> Path:
+def run_translation_exploration(root: Path, freeze_path: Path, translator, retriever,
+                                sources: dict) -> Path:
     verify_freeze(root, freeze_path)
     tests = {row["query_id"]: row for row in approved_test_questions(root, sources)}
     pair_path = root / "data/evaluation/ru_en_pairs_draft.jsonl"
@@ -36,7 +36,7 @@ def run_translation_exploration(root: Path, freeze_path: Path, translator, retri
         for mode, query in (("direct_ru", pair["russian_question"]),
                             ("translated_en", translation["translated_query"]),
                             ("paired_original_en", tests[qid]["question"])):
-            result = retrieve_fn(index, sources, query, 10, "H", vector, hybrid_config)
+            result = retriever.search(query, 10, "H")
             records.append({"pair_id": pair["pair_id"], "test_query_id": qid,
                             "category": tests[qid]["category"], "mode": mode,
                             "russian_question": pair["russian_question"],

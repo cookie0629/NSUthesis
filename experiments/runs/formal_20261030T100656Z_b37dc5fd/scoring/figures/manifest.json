@@ -1,0 +1,9 @@
+{
+  "metrics_sha256": "2827c463931c66edeba175e9bf16e7e7334f7bdbb33c3a210450ca66ed097554",
+  "label_sha256": "e9613c44f463f9d334d39b4b1144362f7c9409c35ab07fa2b8e74ff5074c9b12",
+  "figure_sha256": {
+    "ndcg_at_10.svg": "30355f8fc53aca4a46a07127ceeff8cafa209996755e6948c57134c7edf8aaf6",
+    "paired_ndcg_by_category.svg": "4c1efb8b290749c11e81bd98e08301acb37f3a9b36bb6c9c592753b69017d767"
+  },
+  "generator": "nurbs_knowledge.evaluate.figures.render_figures"
+}

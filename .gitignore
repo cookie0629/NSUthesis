@@ -26,6 +26,7 @@ Thumbs.db
 /data/indexes/*
 !/data/indexes/.gitkeep
 /models/
+/experiments/runs/*/Antigravity-x64.exe
 
 # Document build intermediates; retain final reports and evidence.
 *.aux

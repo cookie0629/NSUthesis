@@ -115,8 +115,7 @@ def verify_freeze(root: Path, freeze_path: Path) -> dict:
     return data
 
 
-def run_evaluation(root: Path, freeze_path: Path, questions: list[dict], retrieve_fn,
-                   index, vector, ontology, sources: dict, hybrid_config: dict,
+def run_evaluation(root: Path, freeze_path: Path, questions: list[dict], retriever,
                    top_k: int = 10, repetitions: int = 3) -> Path:
     freeze = verify_freeze(root, freeze_path)
     if top_k != 10 or repetitions != 3:
@@ -126,11 +125,11 @@ def run_evaluation(root: Path, freeze_path: Path, questions: list[dict], retriev
     # Query encoding and corpus cache are warmed under the same policy for all
     # methods. Ranking and score stability are checked on every repetition.
     for method in METHODS:
-        retrieve_fn(index, sources, questions[0]["question"], top_k, method, vector, hybrid_config, ontology)
+        retriever.search(questions[0]["question"], top_k, method)
     records = []
     for q in questions:
         for method in METHODS:
-            repeats = [retrieve_fn(index, sources, q["question"], top_k, method, vector, hybrid_config, ontology)
+            repeats = [retriever.search(q["question"], top_k, method)
                        for _ in range(repetitions)]
             signature = [(row["chunk_id"], row["score"]) for row in repeats[0]["results"]]
             if any([(row["chunk_id"], row["score"]) for row in repeat["results"]] != signature for repeat in repeats[1:]):

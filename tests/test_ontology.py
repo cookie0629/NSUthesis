@@ -5,6 +5,7 @@ from pathlib import Path
 
 from nurbs_knowledge.retrieve.advanced import enhanced_search
 from nurbs_knowledge.retrieve.ontology import Ontology
+from nurbs_knowledge.retrieve.search import Retriever
 
 
 class FakeIndex:
@@ -81,6 +82,32 @@ class OntologyTests(unittest.TestCase):
         self.assertLessEqual(trace["candidate_count"], 3)
         self.assertEqual(trace["relation_paths"][0]["relation_id"], "r1")
         self.assertTrue(any(row.get("relation_paths") for row in first))
+
+    def test_retriever_exposes_all_six_methods_with_source_attribution(self):
+        index = FakeIndex(self.chunks)
+        sources = {"s": {"title": "Fixture", "canonical_url": "https://example.org/source"}}
+        config = {"candidate_budget": 3, "lexical_candidates": 3, "vector_candidates": 3,
+                  "rrf_k": 60, "max_expansion_terms": 3, "expansion_search_depth": 3,
+                  "term_candidate_slots": 1, "relation_candidate_slots": 1}
+        retriever = Retriever(index, sources, index, config, self.ontology())
+        for method in ("K", "V", "H", "H+T", "H+R", "H+T+R"):
+            with self.subTest(method=method):
+                record = retriever.search("alpha", 3, method)
+                self.assertEqual(record["method"], method)
+                self.assertEqual(record["status"], "matched")
+                self.assertEqual(record["results"][0]["source_title"], "Fixture")
+                self.assertEqual(record["results"][0]["source_url"], "https://example.org/source")
+                self.assertLessEqual(len(record["results"]), 3)
+                self.assertEqual([row["rank"] for row in record["results"]],
+                                 list(range(1, len(record["results"]) + 1)))
+                self.assertEqual(bool(record["trace"]), "+" in method)
+
+    def test_retriever_reports_missing_dependencies(self):
+        retriever = Retriever(FakeIndex(self.chunks), {})
+        for method, message in (("V", "Vector index"), ("H", "Hybrid components"),
+                                ("H+T", "Enhanced retrieval components")):
+            with self.subTest(method=method), self.assertRaisesRegex(ValueError, message):
+                retriever.search("alpha", 3, method)
 
 
 if __name__ == "__main__":

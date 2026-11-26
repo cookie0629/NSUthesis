@@ -1,12 +1,10 @@
 # 检索系统：安装、运行与复现
 
-更新：2026-11-23。已实测 Windows、Python 3.13.17。K 使用标准库；V、H 和本体增强方法依赖固定版本的本地 ONNX E5。俄英翻译使用独立固定版本的 Marian 模型和本地 CPU。548 条标签已统一到 `human_judgments.jsonl`，实际来源包含 AI 补标／复核；尚未计算正式指标。
+已实测 Windows、Python 3.13.17。K 使用标准库。V、H 和本体增强方法依赖固定版本的本地 ONNX E5。俄英翻译使用固定版本 Marian 和 CPU。
 
 ## 环境
 
 当前可直接使用项目内 `.venv\Scripts\python.exe`，无需激活。它基于 `.runtime\nuget-python313\tools\python.exe`，来源为 Python 官方 NuGet 分发包。下载地址、时间和 SHA-256 见 `references/literature/verification/python_runtime.json`。
-
-Python Launcher 中原有 3.13 注册路径无法启动。曾尝试官方签名安装器并显式指定项目目录，但安装器日志显示沿用了旧安装记录，返回 0 后项目目标仍没有解释器，因此该尝试不作为成功安装。没有继续修复系统注册项；改用直接解包的运行时。不要使用 `py -3.13` 作为本次复现命令。
 
 如需重建 `.venv`，先确保项目中的 NuGet 运行时存在，再从项目根目录运行：
 
@@ -68,4 +66,6 @@ Python Launcher 中原有 3.13 注册路径无法启动。曾尝试官方签名�
 
 开发演示计时包含查询编码与排序，不含启动和索引构建。正式运行预热后重复三次，保存每次耗时与中位数。项目负责人整体认可来源、本体、30 道测试题和十组俄英配对题后，`freeze` 已生成 `experiments/protocols/freeze_20261030T100547Z_de7c5f9f/freeze.json`。`eval-run` 的 180 条英文结果保留在原正式运行目录，548 条盲化片段及池清单保持原样。`translate-pairs --freeze ...` 已单列运行，不并入英文主比较。
 
-唯一现用标签为 [human_judgments.jsonl](../experiments/runs/formal_20261030T100656Z_b37dc5fd/human_judgments.jsonl)，保留原六字段并增加 `author="zhao"`；`annotator` 记录实际来源。旧页面、空模板和过程副本已删除，无需继续在页面中手工填写。后续评分先适配现有程序固定的 `human_labels_complete` 状态和来源说明，再以 `--labels experiments/runs/formal_20261030T100656Z_b37dc5fd/human_judgments.jsonl` 计算指标；本轮未执行。方法和局限见 [实验规范](03_evaluation_protocol_zh.md)。
+## 重算已有英文结果
+
+在 [实验入口](../experiments/README.md) 使用 `score --run-dir ... --labels ... --output-dir ...`。当前评分版本从保存的排序读取数据，因此可直接复算。要重建原检索环境，使用实验版本记录中指定的快照和校验方式。

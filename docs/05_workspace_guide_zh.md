@@ -15,11 +15,13 @@
 | `thesis/chapters/` | 俄文论文正文、提纲和中文理解笔记 |
 | `reports/stages/`、`reports/slides/` | 阶段报告、讲稿、学校 Word 原件及交付 PDF |
 | `reports/demos/` | 最后六组开发演示、现场演示结果和俄文指南 |
-| `reports/tools/` | 仍用于重建开题 PDF 的脚本 |
+| `reports/tools/` | 重建开题 PDF、阶段报告 PDF 和 PowerPoint 的脚本 |
 
 `.runtime`、`.venv`、`models/` 和 `data/indexes/` 支持当前本地运行，保留原位。
 
 ## 代码与数据边界
+
+六组检索共用 `retrieve/search.py` 的 `Retriever.search(query, top_k, method)` 接口。命令行、英文评估和俄语探索通过该接口取得排序、来源信息、检索轨迹与计时。
 
 业务逻辑放 `src/`，脚本只负责工作入口。`ingest` 校验来源和原文；`index` 提供 BM25、E5；`retrieve` 实现混合与本体增强；`evaluate` 负责冻结、池化和指标；`translate.py` 处理本地俄英翻译。`answer` 和 `chunk` 当前仍为扩展位置，不表示完整生成回答或通用切分系统已经实现。
 
@@ -30,7 +32,7 @@
 ## 工作结束前
 
 1. 运行与修改相关的校验；命令和环境见 [运行说明](06_running_zh.md)。
-2. 更新项目状态和待办；改变数据、范围或协议时补充决策记录。
+2. 更新项目状态和待办。改变数据或评分协议时，更新实验入口的版本记录。
 3. 移动或删除文件后检查文档链接；不额外生成只重复当前状态的清单。
 4. 报告数字必须来自真实计算，文献说明区分元数据核验与全文精读。俄文写作使用现有源稿；学校模板缺失时不编造格式。
 

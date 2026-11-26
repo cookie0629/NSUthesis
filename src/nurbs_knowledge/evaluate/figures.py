@@ -1,4 +1,4 @@
-"""Deterministic SVG figures from saved, human-labeled metrics."""
+"""Deterministic SVG figures from saved metrics and a labeled pool."""
 from __future__ import annotations
 
 import statistics
