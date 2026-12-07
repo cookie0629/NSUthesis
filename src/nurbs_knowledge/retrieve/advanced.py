@@ -39,7 +39,7 @@ def enhanced_search(index, vector, ontology, query: str, top_k: int, method: str
             linked = r_linked
         for rank, path in enumerate(relation_paths, 1):
             cid = path["evidence_chunk_id"]
-            relation_rows[cid] = ontology.chunks[cid]
+            relation_rows[cid] = ontology.chunks[cid].copy()
             relation_scores[cid] = relation_scores.get(cid, 0.0) + 1 / (k + rank)
             paths_by_chunk.setdefault(cid, []).append(path)
     ranked_r = sorted(relation_scores, key=lambda cid: (-relation_scores[cid], cid))[:config["relation_candidate_slots"]]

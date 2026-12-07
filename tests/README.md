@@ -1,6 +1,6 @@
 # 检查与测试
 
-当前基线为 28 项 unittest。使用项目环境从根目录运行：
+使用项目环境从根目录运行测试：
 
 ```powershell
 & .\.venv\Scripts\python.exe -B -m unittest discover -s tests -v

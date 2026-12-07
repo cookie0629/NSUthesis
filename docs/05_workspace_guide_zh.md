@@ -4,18 +4,18 @@
 
 ## 文件放在哪里
 
-| 目录 | 内容 |
-| --- | --- |
-| `src/nurbs_knowledge/`、`tests/` | 正式 Python 实现与实质性测试 |
-| `scripts/`、`configs/` | 环境、下载、建库入口与固定配置 |
-| `data/` | 原始 OCCT、来源、片段、本体、问题与索引 |
-| `experiments/protocols/` | 冻结协议与输入哈希 |
-| `experiments/runs/` | 英文正式运行、唯一标签文件和独立俄语探索 |
-| `references/` | 学校要求、许可、文献原文、书目及阅读笔记 |
-| `thesis/chapters/` | 俄文论文正文、提纲和中文理解笔记 |
-| `reports/stages/`、`reports/slides/` | 阶段报告、讲稿、学校 Word 原件及交付 PDF |
-| `reports/demos/` | 最后六组开发演示、现场演示结果和俄文指南 |
-| `reports/tools/` | 重建开题 PDF、阶段报告 PDF 和 PowerPoint 的脚本 |
+| 目录                                  | 内容                                 |
+| ----------------------------------- | ---------------------------------- |
+| `src/nurbs_knowledge/`、`tests/`     | 正式 Python 实现与实质性测试                 |
+| `scripts/`、`configs/`               | 环境、下载、建库入口与固定配置                    |
+| `data/`                             | 原始 OCCT、来源、片段、本体、问题与索引             |
+| `experiments/protocols/`            | 冻结协议与输入哈希                          |
+| `experiments/runs/`                 | 英文正式运行、唯一标签文件和独立俄语探索               |
+| `references/`                       | 学校要求、许可、文献原文、书目及阅读笔记               |
+| `thesis/chapters/`                  | 俄文论文正文和中文绪论笔记                      |
+| `reports/stages/`、`reports/slides/` | 阶段报告、讲稿、学校 Word 原件及交付 PDF          |
+| `reports/demos/`                    | 最后六组开发演示、现场演示结果和俄文指南               |
+| `reports/tools/`                    | 重建开题 PDF、阶段报告 PDF 和 PowerPoint 的脚本 |
 
 `.runtime`、`.venv`、`models/` 和 `data/indexes/` 支持当前本地运行，保留原位。
 
@@ -36,4 +36,4 @@
 3. 移动或删除文件后检查文档链接；不额外生成只重复当前状态的清单。
 4. 报告数字必须来自真实计算，文献说明区分元数据核验与全文精读。俄文写作使用现有源稿；学校模板缺失时不编造格式。
 
-早期阅读结论、学习指南、周报和旧讲稿保留作为独立写作记录，按其文首日期理解，不作为当前操作入口。旧版重复演示及已替代的标注过程文件已按用户要求直接删除，未另建归档。
+历史周报、讲稿及学习笔记按文首日期查阅。日常阅读从[根目录](../README.md)进入。

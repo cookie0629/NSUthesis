@@ -109,6 +109,29 @@ class OntologyTests(unittest.TestCase):
             with self.subTest(method=method), self.assertRaisesRegex(ValueError, message):
                 retriever.search("alpha", 3, method)
 
+    def test_relation_ranks_do_not_leak_into_other_methods(self):
+        index = FakeIndex(self.chunks)
+        sources = {"s": {"title": "Fixture", "canonical_url": "https://example.org/source"}}
+        config = {"candidate_budget": 3, "lexical_candidates": 1, "vector_candidates": 3,
+                  "rrf_k": 60, "max_expansion_terms": 3, "expansion_search_depth": 3,
+                  "term_candidate_slots": 1, "relation_candidate_slots": 1}
+        retriever = Retriever(index, sources, index, config, self.ontology())
+        methods = ("K", "V", "H", "H+T")
+        baseline = {method: retriever.search("alpha", 3, method)["results"] for method in methods}
+        for relation_method in ("H+R", "H+T+R"):
+            with self.subTest(relation_method=relation_method):
+                results = retriever.search("alpha", 3, relation_method)["results"]
+                self.assertEqual(next(row for row in results if row["chunk_id"] == "b")["R_rank"], 1)
+                for method in methods:
+                    self.assertEqual(retriever.search("alpha", 3, method)["results"], baseline[method])
+
+    def test_retriever_rejects_queries_without_words_for_all_methods(self):
+        retriever = Retriever(FakeIndex(self.chunks), {})
+        for method in ("K", "V", "H", "H+T", "H+R", "H+T+R"):
+            for query in ("", "  ", "!!!", "___"):
+                with self.subTest(method=method, query=query), self.assertRaisesRegex(ValueError, "word or API identifier"):
+                    retriever.search(query, 3, method)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import time
 
+from nurbs_knowledge.common import tokenize
 from nurbs_knowledge.retrieve.advanced import enhanced_search
 from nurbs_knowledge.retrieve.hybrid import rrf_fuse
 
@@ -20,6 +21,8 @@ class Retriever:
 
     def search(self, query: str, top_k: int, method: str = "K") -> dict:
         start = time.perf_counter()
+        if not any(term.strip("_") for term in tokenize(query)):
+            raise ValueError("query must contain at least one word or API identifier")
         trace = {}
         if method == "K":
             results = self.index.search(query, top_k)

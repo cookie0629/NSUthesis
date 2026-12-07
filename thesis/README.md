@@ -1,4 +1,6 @@
-# 俄文论文正文
+# 俄文论文初稿
+
+2026-12-07：七章合计约 4,100 个俄文词，已形成第一阶段方法、结果与局限的初稿。第二阶段将补充 OCCT 领域论证、新版本实验和实际使用验证；整篇毕业论文的正式模板与最终审核仍待落实。论文题目暂保留。[当前计划](../docs/01_research_plan_zh.md)
 
 **Разработка средств поддержки онтологически обогащённого поиска знаний для моделирования и восстановления NURBS-поверхностей**
 
@@ -10,6 +12,4 @@
 6. [Результаты и обсуждение](chapters/06_results_ru.md)
 7. [Заключение](chapters/07_conclusion_ru.md)
 
-正文以 Markdown 保存，引用键对应 [BibTeX 书目](../references/bibliography.bib)。[实验入口](../experiments/README.md) 有原始记录、指标和图表。[技术协议](../reports/stages/technical_acceptance_ru.md) 说明使用和验收步骤。学校整篇论文排版将按之后取得的 [正式要求](../references/school/requirements.md) 调整。
-
-[早期章节提纲](chapters/00_outline_ru.md) 和 [中文绪论笔记](chapters/01_introduction_notes_zh.md) 可供追溯写作过程。
+[BibTeX 书目](../references/bibliography.bib) · [实验数据与图表](../experiments/README.md) · [技术协议](../reports/stages/technical_acceptance_ru.md) · [学校排版要求](../references/school/requirements.md) · [中文绪论笔记](chapters/01_introduction_notes_zh.md)

@@ -1,4 +1,6 @@
 import json
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -78,7 +80,11 @@ class MetricsTests(unittest.TestCase):
             self.assertEqual(result["by_category"]["definition_api"], result["macro"])
             self.assertGreater(result["macro"]["H+T+R"]["ndcg_at_10"], result["macro"]["H"]["ndcg_at_10"])
             self.assertEqual(len(result["paired_htr_minus_h"]), 1)
-            another = score_run(run, labels, run / "repeat")
+            cli = subprocess.run([sys.executable, "-B", "-m", "nurbs_knowledge", "--root", str(run / "no-corpus"),
+                                  "score", "--run-dir", str(run), "--labels", str(labels),
+                                  "--output-dir", str(run / "repeat")],
+                                 capture_output=True, text=True, encoding="utf-8", cwd=run, check=True)
+            another = Path(cli.stdout.strip())
             with self.assertRaises(FileExistsError):
                 score_run(run, labels)
             self.assertTrue((target.parent / "figures/ndcg_at_10.svg").read_text(encoding="utf-8").startswith("<svg"))

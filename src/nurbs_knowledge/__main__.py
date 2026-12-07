@@ -134,6 +134,10 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     root = args.root.resolve()
     try:
+        if args.command == "score":
+            print(score_run(args.run_dir.resolve(), args.labels.resolve(),
+                            args.output_dir.resolve() if args.output_dir is not None else None))
+            return 0
         started = time.perf_counter()
         sources, chunks, errors = validate_corpus(root)
         if errors:
@@ -149,10 +153,6 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if args.command == "make-pool":
             print(make_blinded_pool(root, args.run_dir.resolve(), args.independent_evidence.resolve(), args.seed))
-            return 0
-        if args.command == "score":
-            print(score_run(args.run_dir.resolve(), args.labels.resolve(),
-                            args.output_dir.resolve() if args.output_dir is not None else None))
             return 0
         if args.command == "translate":
             result = RussianEnglishTranslator(root).translate(args.query)
