@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "data/README.md",
+                "file": "AGENTS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "AGENTS"
             }
           }
         ],
@@ -205,13 +205,28 @@
   },
   "active": "77358b9504708442",
   "lastOpenFiles": [
-    "build/defense/after.pdf",
-    "build/defense/audit.py",
-    "build/defense/links.py",
-    "build/defense/proof2.json",
-    "build/defense/checked/Defense_Stage1_RU.pptx",
-    "build/defense/checked",
-    "build/defense/check.pdf",
+    "reports/stages/~$aosongtao_09.03.01_PIiKN_VKR_annot_filled.docx",
+    "reports/stages/~WRL0003.tmp",
+    "reports/stages/~WRD0002.tmp",
+    "reports/stages/~$fense_RU_ZH.docx",
+    "README.md",
+    "scripts/README.md",
+    "reports/slides/VKR_Zhao23216.pdf",
+    "reports/stages/stage_report_ru.pdf",
+    "references/literature/fulltext/colbert_arxiv_pdf.pdf",
+    "experiments/README.md",
+    "docs/todo.md",
+    "docs/project_status.md",
+    "docs/06_running_zh.md",
+    "docs/05_workspace_guide_zh.md",
+    "docs/01_research_plan_zh.md",
+    "data/README.md",
+    "configs/README.md",
+    "build/practice_2027_qa/artifact.md",
+    "reports/slides/pptDED7.tmp",
+    "reports/slides/~$Defense_Stage1_RU.pptx",
+    "reports/stages/~WRL0001.tmp",
+    "reports/stages/~WRD0000.tmp",
     "build/defense/native9.png",
     "build/defense/native8.png",
     "build/defense/native7.png",
@@ -222,11 +237,6 @@
     "build/defense/native2.png",
     "build/defense/native11.png",
     "build/defense/native10.png",
-    "build/defense/proof.json",
-    "reports/slides/Defense_Stage1_RU.pptx",
-    "build/defense/draft.pptx.inspect.ndjson",
-    "build/defense/draft.pptx",
-    "build/practice_2027_qa/artifact.md",
     "reports/stages/translation_exploration_ru.md",
     "reports/stages/VKR_committee_proposal_explainer_zh.md",
     "reports/stages/VKR_committee_proposal_speech_ru.md",
@@ -237,19 +247,9 @@
     "thesis/chapters/02_review_ru.md",
     "thesis/README.md",
     "AGENTS.md",
-    "README.md",
-    "docs/todo.md",
-    "docs/01_research_plan_zh.md",
-    "data/README.md",
-    "configs/README.md",
     "models/opus-mt-ru-en/README.md",
     "models/e5-small/README.md",
     "references/literature/verification/translation_model_card.md",
-    "references/literature/verification/e5_model_card.md",
-    "references/notes/additional_methods_zh.md",
-    "references/notes/BM25_zh.md",
-    "references/notes/fulltext_reading_2026-10-30_zh.md",
-    "references/notes/RAG_zh.md",
-    "references/notes/Sentence-BERT_zh.md"
+    "references/literature/verification/e5_model_card.md"
   ]
 }
