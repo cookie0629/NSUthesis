@@ -9,7 +9,7 @@
 | [盲化池](runs/formal_20261030T100656Z_b37dc5fd/blinded_pool.jsonl) · [唯一标签](runs/formal_20261030T100656Z_b37dc5fd/human_judgments.jsonl) | 548 个题目与片段组合，覆盖和来源以评分结果为准 |
 | [指标 JSON](runs/formal_20261030T100656Z_b37dc5fd/scoring/metrics.json) · [逐题 CSV](runs/formal_20261030T100656Z_b37dc5fd/scoring/per_query_metrics.csv) | 六组宏平均、类别汇总和组合组对 H 的配对差值 |
 | [nDCG 图](runs/formal_20261030T100656Z_b37dc5fd/scoring/figures/ndcg_at_10.svg) · [类别差值图](runs/formal_20261030T100656Z_b37dc5fd/scoring/figures/paired_ndcg_by_category.svg) | SVG 与 [哈希清单](runs/formal_20261030T100656Z_b37dc5fd/scoring/figures/manifest.json) |
-| [俄语探索清单](runs/ru_explore_20261030T100837Z_98fd6477/manifest.json) · [分析](../reports/stages/translation_exploration_ru.md) | 十组直接俄语、机器译文及配对英语的独立比较 |
+| [俄语探索清单](runs/ru_explore_20261030T100837Z_98fd6477/manifest.json) · [总文档附录 C](../thesis/Stage1_RU_ZH.docx) | 十组直接俄语、机器译文及配对英语的独立比较 |
 
 ## 复算
 
@@ -20,7 +20,7 @@ $run = 'experiments/runs/formal_20261030T100656Z_b37dc5fd'
 & .\.venv\Scripts\python.exe -B -m nurbs_knowledge score --run-dir $run --labels "$run/human_judgments.jsonl" --output-dir 'build/recomputed-scoring'
 ```
 
-省略 `--output-dir` 时使用 `$run/scoring`。复算无需本地语料或模型。评分按池清单校验排序和盲化池的哈希，检查盲化池与标签一一对应，并汇总标注来源。[标注方法](../docs/03_evaluation_protocol_zh.md)
+省略 `--output-dir` 时使用 `$run/scoring`。复算无需本地语料或模型。评分按池清单校验排序和盲化池的哈希，检查盲化池与标签一一对应，并汇总标注来源。[标注方法见第五章](../thesis/Stage1_RU_ZH.docx)
 
 ## 版本记录
 

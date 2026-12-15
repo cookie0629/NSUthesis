@@ -1,21 +1,22 @@
 # 汇报与学校材料
 
-## 阶段结果
+## 第一阶段答辩
 
-| 材料                                                                                | 内容                    |
-| --------------------------------------------------------------------------------- | --------------------- |
-| [俄文阶段 PDF](stages/stage_report_ru.pdf) · [Markdown 源稿](stages/stage_report_ru.md) | 六组结果、升降案例和局限          |
-| [俄文 PowerPoint](slides/stage_results_ru.pptx)                                     | 八页，包含可编辑的指标表          |
-| [技术文档与测试协议](stages/technical_acceptance_ru.md)                                    | 程序说明、操作手册、实测结果及人工计时方案 |
-| [现场演示稿](demos/live_demo_guide_ru.md) · [开发演示](demos/README.md)                    | 查询操作、来源跳转和扩展路径        |
-| [俄语翻译探索](stages/translation_exploration_ru.md)                                    | 译文、排序一致度及标签覆盖         |
+[俄文投影 PPT](slides/Defense_Stage1_RU.pptx) · [逐页中俄讲稿](stages/Defense_RU_ZH.docx) · [中俄总文档](../thesis/Stage1_RU_ZH.docx)
+
+11 页，按约十分钟排练。第 2–3 页解释面板恢复与接缝，第 4 页用 [SameParameter 实际记录](demos/frozen_live_demo.json) 演示，第 7–9 页讲正式结果和正反案例。第 10 页单列俄语探索。讲稿一页对应一张幻灯片。
+
+| 其他材料 | 用途 |
+| --- | --- |
+| [俄文阶段 PDF](stages/stage_report_ru.pdf) · [原八页汇报](slides/stage_results_ru.pptx) | 保留 11 月 24 日的阶段版本 |
+| [总文档导航](../thesis/README.md) | 附录 A 为阶段记录，C 为翻译实验，D 为现场演示与测试协议，E 为开题讲稿与答问，F 为学期报告 |
+| [演示与运行记录](demos/README.md) | 开发演示、原文定位和扩展路径 |
 
 ## 开题与学校原件
 
 | 材料 | 内容 |
 | --- | --- |
 | [俄文开题汇报 PDF](slides/VKR_Zhao23216.pdf) | 十页，研究问题、技术路线和预期结果 |
-| [俄文演讲稿](stages/VKR_committee_proposal_speech_ru.md) / [中文逐页讲解](stages/VKR_committee_proposal_explainer_zh.md) | 约十分钟，逐页对应 |
 | [VKR 俄文批注填写版](stages/Zhaosongtao_09.03.01_PIiKN_VKR_annot_filled.docx) | 历史摘要；专业字段与新实习模板存在差异，原件保留，当前实习使用已确认的新模板专业 |
 | [第 7 题技术任务书](stages/Задание_7/ТЗ_Чжао.docx) | 2026-11-24 按 ГОСТ 重写的俄文课程作业，批准页保留必要签署栏 |
 | [第 8 题带批注原稿](stages/Задание_8/ТЗ_Анисимов.docx) | Анисимов 的 ТЗ 副本，含 8 条俄文 Word 批注；原稿保留在第 7 题目录 |
@@ -23,23 +24,12 @@
 
 ## 第二阶段实习（2027）
 
-第一阶段已完成技术收尾，正式答辩、评定与签署按实际办理。第二阶段为 2027-01-19—03-09，材料在 03-08 前完成；以下为待导师审阅和签署的材料，未代发，未填写未来考核结论。
-
-| 材料 | 用途 |
-| --- | --- |
-| [个人任务书](practice_2027/Индивидуальное_задание_Чжао.docx) | 学校附件 1，含具体要求、阶段成果和七项能力指标 |
-| [实习申请](practice_2027/Заявление_на_практику_Чжао.docx) | 学校附件 4，拟赴 ИСИ СО РАН 人工智能实验室 |
-| [导师汇报与可发送消息](practice_2027/Сообщение_руководителю_Чжао.docx) | 第一阶段实际成果、第二阶段安排、保留论文题目建议及待确认事项 |
+**供导师审阅的材料为[附件 1 工作进度表](practice_2027/План-график_Чжао.docx)**。仅填写 «Совместный рабочий план-график» 的五列表格，其余栏位保留学校原样。八项安排覆盖 2027-01-19 至 03-09，材料在 03-08 前完成。阶段 2.3 比较向量模型，阶段 2.4–2.5 实现并检验上下文约束。尚待导师确认和实际签署。
 
 [中文实施计划](../docs/01_research_plan_zh.md) · [学校要求与模板来源](../references/school/requirements.md)。必要签名、实际日期、任命及未知实践负责人栏位保留。原附件 2、3 留待实践结束后据实生成报告与导师评价。
 
-## 修改与重建
+## 重建历史材料
 
-生成入口为 [开题 PDF](tools/build_committee_proposal_pdf.py)、[阶段 PDF](tools/build_stage_report_pdf.py) 和 [阶段幻灯片](tools/build_stage_slides.mjs)。阶段 PDF 使用 ReportLab。幻灯片由本地 Artifact Tool 生成，将 `VK_STAGE_ARTIFACT_TOOL` 指向其 `artifact_tool.mjs`，传入新 PPTX 路径。第二个可选参数为逐页预览目录。
+[开题 PDF](tools/build_committee_proposal_pdf.py)与[阶段 PDF](tools/build_stage_report_pdf.py)使用 ReportLab。后者从总文档内核对并读取原始报告，正文的后续修改不会改写历史报告。[旧八页幻灯片脚本](tools/build_stage_slides.mjs) 使用本地 Artifact Tool，环境变量 `VK_STAGE_ARTIFACT_TOOL` 指向 `artifact_tool.mjs`，参数为新 PPTX 路径与可选预览目录。新版答辩稿直接在 PowerPoint 中编辑。
 
-三份实习 Word 的生成入口为 [实习文档构建脚本](tools/build_practice_documents.py)，使用附带的文档 Python 运行时（`lxml`、`python-docx`）。默认写入 `reports/practice_2027/`；重建时先用 `--output-dir` 指向临时目录比较，避免覆盖用户后来修改的签字材料。附件 1、4 只替换包内正文，学校原始模板及其他包部件保持不变。
-
-## 历史写作记录
-
-- [2026-10-22 周报](weekly/2026-10-22_weekly_zh.md)与[约五分钟俄文汇报稿](stages/2026-10-22_bm25_brief_ru.md)。
-- [2026-10-06 周报](weekly/2026-10-06_weekly_zh.md)与[初始俄文讲稿](stages/2026-10-06_setup_brief_ru.md)。
+[实习脚本](tools/build_practice_documents.py)只用于在新目录重建早期任务书、申请与导师消息草稿。当前进度表单独基于[学校附件 1](<../实习模板/Прил 1_ИЗ на практику_Бакалавриат_КНиС_ПТ_8 семестр.docx>)编辑。

@@ -15,7 +15,7 @@
 
 ## 现场演示
 
-- [俄文演示指南](live_demo_guide_ru.md)：约 3–4 分钟，使用 SameParameter、边容差和有效性案例。
+- [总文档附录 D.2](../../thesis/Stage1_RU_ZH.docx)：约 3–4 分钟，使用 SameParameter、边容差和有效性案例。
 - [保存的现场查询结果](frozen_live_demo.json)：包含原问题、扩展项、关系路径、片段和来源定位。
 
 命令：
@@ -27,4 +27,4 @@
 
 ## 正式实验
 
-英文正式检索、统一标签和计算结果见 [实验入口](../../experiments/README.md)。本目录保留十道开发题的运行记录。俄语翻译案例见 [独立探索说明](../stages/translation_exploration_ru.md)。
+英文正式检索、统一标签和计算结果见 [实验入口](../../experiments/README.md)。本目录保留十道开发题的运行记录。俄语翻译案例见 [总文档附录 C](../../thesis/Stage1_RU_ZH.docx)。
