@@ -13,30 +13,18 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "reports/weekly/2026-10-22_weekly_zh.md",
+                "file": "experiments/README.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-10-22_weekly_zh"
-            }
-          },
-          {
-            "id": "77358b9504708442",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AGENTS.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AGENTS"
+              "title": "README"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -203,53 +191,53 @@
       "bases:新建数据库": false
     }
   },
-  "active": "77358b9504708442",
+  "active": "a5af6ec9f4f89224",
   "lastOpenFiles": [
-    "reports/stages/~$aosongtao_09.03.01_PIiKN_VKR_annot_filled.docx",
-    "reports/stages/~WRL0003.tmp",
-    "reports/stages/~WRD0002.tmp",
+    "reports/report/~$заурус_и_фрагменты_корпуса_OCCT_Чжао.docx",
+    "reports/report/~$чет_Чжао_Сунтао.docx",
     "reports/stages/~$fense_RU_ZH.docx",
+    "reports/slides/~$Defense_Stage1_RU.pptx",
+    "docs/06_running_zh.md",
+    "docs/01_research_plan_zh.md",
+    "build/practice_2027_qa/artifact.md",
+    "build/semester7_report_check/artifact.md",
+    "AGENTS.md",
+    "docs/几何算法工程师检索问答系统建设计划书.docx",
+    "build/geometry_product_plan_qa/page20.png",
+    "build/b2/verify.py",
+    "build/geometry_product_plan_qa/msoEADE.tmp",
+    "build/b2/retest/figures/paired_ndcg_by_category.svg",
+    "build/b2/retest/figures/ndcg_at_10.svg",
+    "build/b2/retest/figures/manifest.json",
+    "build/b2/retest/per_query_metrics.csv",
+    "build/b2/retest/metrics.json",
+    "build/b2/retest/figures",
+    "thesis/README.md",
+    "build/geometry_product_plan_qa/page19.png",
+    "build/geometry_product_plan_qa/page18.png",
+    "build/geometry_product_plan_qa/page17.png",
+    "build/geometry_product_plan_qa/page16.png",
+    "build/geometry_product_plan_qa/page15.png",
+    "build/geometry_product_plan_qa/page14.png",
+    "build/geometry_product_plan_qa/page13.png",
     "README.md",
+    "tests/README.md",
+    "stages/Задание_8/Рец_Анисимов_Чжао.docx.md",
+    "reports/README.md",
+    "references/school/requirements.md",
+    "references/review/2026-10-30_review_packet_zh.md",
+    "references/literature/verification/e5_model_card.md",
+    "references/literature/verification/translation_model_card.md",
     "scripts/README.md",
-    "reports/slides/VKR_Zhao23216.pdf",
-    "reports/stages/stage_report_ru.pdf",
-    "references/literature/fulltext/colbert_arxiv_pdf.pdf",
     "experiments/README.md",
     "docs/todo.md",
     "docs/project_status.md",
-    "docs/06_running_zh.md",
     "docs/05_workspace_guide_zh.md",
-    "docs/01_research_plan_zh.md",
     "data/README.md",
     "configs/README.md",
-    "build/practice_2027_qa/artifact.md",
-    "reports/slides/pptDED7.tmp",
-    "reports/slides/~$Defense_Stage1_RU.pptx",
-    "reports/stages/~WRL0001.tmp",
-    "reports/stages/~WRD0000.tmp",
-    "build/defense/native9.png",
-    "build/defense/native8.png",
-    "build/defense/native7.png",
-    "build/defense/native6.png",
-    "build/defense/native5.png",
-    "build/defense/native4.png",
-    "build/defense/native3.png",
-    "build/defense/native2.png",
-    "build/defense/native11.png",
-    "build/defense/native10.png",
     "reports/stages/translation_exploration_ru.md",
     "reports/stages/VKR_committee_proposal_explainer_zh.md",
     "reports/stages/VKR_committee_proposal_speech_ru.md",
-    "reports/weekly/2026-10-06_weekly_zh.md",
-    "reports/weekly/2026-10-22_weekly_zh.md",
-    "thesis/chapters/01_introduction_ru.md",
-    "thesis/chapters/01_introduction_notes_zh.md",
-    "thesis/chapters/02_review_ru.md",
-    "thesis/README.md",
-    "AGENTS.md",
-    "models/opus-mt-ru-en/README.md",
-    "models/e5-small/README.md",
-    "references/literature/verification/translation_model_card.md",
-    "references/literature/verification/e5_model_card.md"
+    "reports/weekly/2026-10-06_weekly_zh.md"
   ]
 }

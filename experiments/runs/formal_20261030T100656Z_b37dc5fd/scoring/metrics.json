@@ -1,6 +1,6 @@
 {
   "status": "label_coverage_complete",
-  "label_sha256": "e9613c44f463f9d334d39b4b1144362f7c9409c35ab07fa2b8e74ff5074c9b12",
+  "label_sha256": "80b267d1718a5e0a8b50734d4069918206f579970e67bd6d1b85ca4a97f0342f",
   "pool_sha256": "042734c667cc9b756b2a77ff3e4aae9c0d0b6b7ebc2874099daf2e8f4e2349c2",
   "retrieval_sha256": "9da5c281198e67f1fa7c80eb5ceb9ebfd0b859670dd7a4164ea87751caaece64",
   "run_manifest_sha256": "866a8cc2c5aabbd44ccf33c63ec52dd5633fd2204853d6e2325b272d457455d0",
@@ -11,8 +11,8 @@
   "label_count": 548,
   "question_count": 30,
   "annotator_counts": {
-    "Codex (AI review of Zhao)": 94,
-    "Codex (AI)": 454
+    "batch_01": 94,
+    "batch_02": 454
   },
   "grade_counts": {
     "0": 440,
